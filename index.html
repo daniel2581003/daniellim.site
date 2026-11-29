@@ -76,29 +76,34 @@
 <main id="konten">
   <h1 class="sr-only">IM3: Paket Data, Isi Pulsa dan Provider Internet Terbaik</h1>
 
-  <!-- HERO CAROUSEL (GANTI: banner asli di images/banner-1.jpg dst.) -->
-  <section aria-roledescription="carousel" aria-label="Banner promo" class="relative h-[300px] overflow-hidden bg-black text-white md:h-[388px]">
-    <div data-slide class="absolute inset-0 flex flex-col items-center justify-start bg-[radial-gradient(ellipse_at_top_left,#5a0d10,#000_55%)] px-4 pt-8 text-center transition-opacity duration-500 md:pt-12">
-      <span class="absolute left-4 top-4 flex h-16 w-16 items-center justify-center rounded-full bg-[#b3121a] font-['Fredoka'] text-sm font-semibold md:left-14 md:top-6 md:h-20 md:w-20 md:text-base">5G</span>
-      <p class="font-['Fredoka'] text-xl font-semibold leading-tight md:text-3xl">Miliki iPhone 18 Pro<br>dengan IM3 Platinum</p>
-      <p class="mt-1 text-xs md:text-sm">Pesan Sekarang dengan Cicilan Hanya Rp499 Ribu per Bulan</p>
-      <p class="mt-3 text-lg font-semibold md:mt-5 md:text-2xl">&#63743; iPhone 18 Pro</p>
-      <div class="relative mt-1 flex w-full max-w-xl justify-center" aria-hidden="true">
-        <span class="font-['Fredoka'] text-[90px] font-semibold leading-none tracking-tight text-neutral-300 md:text-[170px]">PRO</span>
-        <span class="absolute left-1/2 top-1/2 h-14 w-48 -translate-x-1/2 -translate-y-1/2 -rotate-[4deg] rounded-xl bg-gradient-to-r from-[#5a2430] to-[#8a4050] shadow-xl md:h-24 md:w-72"></span>
-      </div>
-      <p class="absolute bottom-4 right-4 text-[10px] font-semibold md:right-32 md:text-xs">im3.id/iphone18pro</p>
-    </div>
-    <div data-slide class="pointer-events-none absolute inset-0 flex flex-col items-center justify-center bg-[#ed1c24] px-4 text-center opacity-0 transition-opacity duration-500" aria-hidden="true">
-      <p class="font-['Fredoka'] text-2xl font-semibold md:text-4xl">Rasakan Internetan Begitu Nyata</p>
-      <p class="mt-2 max-w-xl text-sm md:text-base">Indosat 5G bikin streaming, video call, dan Prompt AI terasa lebih lancar.</p>
-      <a href="#5g" tabindex="-1" class="mt-5 rounded-full bg-white px-6 py-2.5 text-xs font-bold text-[#ed1c24]">SELENGKAPNYA</a>
-    </div>
-    <div data-slide class="pointer-events-none absolute inset-0 flex flex-col items-center justify-center bg-[#ffd600] px-4 text-center text-[#212529] opacity-0 transition-opacity duration-500" aria-hidden="true">
-      <p class="font-['Fredoka'] text-2xl font-semibold md:text-4xl">Nomor Modus No More dengan IM3 SATSPAM</p>
-      <p class="mt-2 max-w-xl text-sm md:text-base">Anti Spam &amp; Scam, proteksi real-time dari Indosat IM3.</p>
-      <a href="#satspam" tabindex="-1" class="mt-5 rounded-full bg-[#ed1c24] px-6 py-2.5 text-xs font-bold text-white">SELENGKAPNYA</a>
-    </div>
+  <section aria-roledescription="carousel" aria-label="Banner promo" class="relative h-[200px] overflow-hidden bg-black sm:h-[260px] md:h-[388px]">
+
+  <div data-slide class="absolute inset-0 transition-opacity duration-500">
+    <a href="#paket" class="block h-full w-full focus-visible:ring-4 focus-visible:ring-inset focus-visible:ring-white">
+      <picture>
+        <source media="(min-width: 768px)" srcset="images/banner-1.jpg">
+        <img src="images/banner-1-m.jpg" alt="Internet lancar, hidup lebih simpel. Pilih paket data sesuai kebutuhanmu, kuota besar harga bersahabat." width="800" height="400" class="h-full w-full object-cover">
+      </picture>
+    </a>
+  </div>
+
+  <div data-slide class="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-500" aria-hidden="true">
+    <a href="#5g" tabindex="-1" class="block h-full w-full focus-visible:ring-4 focus-visible:ring-inset focus-visible:ring-white">
+      <picture>
+        <source media="(min-width: 768px)" srcset="images/banner-2.jpg">
+        <img src="images/banner-2-m.jpg" alt="Streaming tanpa buffer. Nonton, video call, dan main game terasa lebih responsif di jaringan 5G." width="800" height="400" loading="lazy" class="h-full w-full object-cover">
+      </picture>
+    </a>
+  </div>
+
+  <div data-slide class="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-500" aria-hidden="true">
+    <a href="#satspam" tabindex="-1" class="block h-full w-full focus-visible:ring-4 focus-visible:ring-inset focus-visible:ring-white">
+      <picture>
+        <source media="(min-width: 768px)" srcset="images/banner-3.jpg">
+        <img src="images/banner-3-m.jpg" alt="Waspada nomor modus. Kenali ciri penipuan lewat SMS dan telepon, jangan bagikan kode OTP." width="800" height="400" loading="lazy" class="h-full w-full object-cover">
+      </picture>
+    </a>
+  </div>
     <button id="prev" type="button" aria-label="Slide sebelumnya" class="absolute left-2 top-1/2 hidden h-10 w-10 -translate-y-1/2 rounded-full bg-white/20 text-xl hover:bg-white/40 focus-visible:ring-2 focus-visible:ring-white md:block">&#8249;</button>
     <button id="next" type="button" aria-label="Slide berikutnya" class="absolute right-2 top-1/2 hidden h-10 w-10 -translate-y-1/2 rounded-full bg-white/20 text-xl hover:bg-white/40 focus-visible:ring-2 focus-visible:ring-white md:block">&#8250;</button>
     <div id="dots" class="absolute bottom-2 left-1/2 flex -translate-x-1/2 gap-2"></div>
@@ -232,13 +237,13 @@
   <div class="bg-[#222]">
     <div class="mx-auto flex max-w-[1140px] flex-col items-center gap-4 px-4 py-4 text-sm md:flex-row md:justify-between">
       <p class="text-center">Indosat Ooredoo Hutchison &copy; 2026 All Right Reserved</p>
-      <div class="flex items-center gap-2"><span>Follow us</span>
-        <a href="https://www.facebook.com/IndosatIM3" target="_blank" rel="noopener" aria-label="Facebook" class="flex h-8 w-8 items-center justify-center rounded-full bg-[#3b82f6] font-bold text-white focus-visible:ring-2 focus-visible:ring-white">f</a>
-        <a href="https://instagram.com/indosatim3" target="_blank" rel="noopener" aria-label="Instagram" class="flex h-8 w-8 items-center justify-center rounded-full bg-neutral-700 text-white focus-visible:ring-2 focus-visible:ring-white">&#9678;</a>
-        <a href="https://x.com/indosatim3" target="_blank" rel="noopener" aria-label="X (Twitter)" class="flex h-8 w-8 items-center justify-center rounded-full bg-neutral-700 font-bold text-white focus-visible:ring-2 focus-visible:ring-white">X</a>
-        <a href="https://youtube.com/indosat" target="_blank" rel="noopener" aria-label="YouTube" class="flex h-8 w-8 items-center justify-center rounded-full bg-[#e53935] text-white focus-visible:ring-2 focus-visible:ring-white">&#9654;</a>
-        <a href="https://www.tiktok.com/@indosatim3" target="_blank" rel="noopener" aria-label="TikTok" class="flex h-8 w-8 items-center justify-center rounded-full bg-neutral-200 font-bold text-black focus-visible:ring-2 focus-visible:ring-white">&#9834;</a>
-      </div>
+    <div class="flex items-center gap-2"><span>Follow us</span>
+  <a href="https://www.facebook.com/IndosatIM3" target="_blank" rel="noopener" aria-label="Facebook" class="flex h-8 w-8 items-center justify-center rounded-full bg-neutral-700 text-white hover:bg-[#ed1c24] focus-visible:ring-2 focus-visible:ring-white"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-9h3l.5-3.5h-3.5V7.3c0-1 .3-1.8 1.8-1.8H17V2.4c-.3 0-1.3-.1-2.4-.1-2.6 0-4.3 1.6-4.3 4.5v2.7H7.5V13h2.8v9h3.2z"/></svg></a>
+  <a href="https://instagram.com/indosatim3" target="_blank" rel="noopener" aria-label="Instagram" class="flex h-8 w-8 items-center justify-center rounded-full bg-neutral-700 hover:bg-[#ed1c24] focus-visible:ring-2 focus-visible:ring-white"><img src="images/instagram.svg" alt="" width="16" height="16" class="h-4 w-4 brightness-0 invert"></a>
+  <a href="https://x.com/indosatim3" target="_blank" rel="noopener" aria-label="X (Twitter)" class="flex h-8 w-8 items-center justify-center rounded-full bg-neutral-700 hover:bg-[#ed1c24] focus-visible:ring-2 focus-visible:ring-white"><img src="images/x.svg" alt="" width="16" height="16" class="h-4 w-4 brightness-0 invert"></a>
+  <a href="https://youtube.com/indosat" target="_blank" rel="noopener" aria-label="YouTube" class="flex h-8 w-8 items-center justify-center rounded-full bg-neutral-700 hover:bg-[#ed1c24] focus-visible:ring-2 focus-visible:ring-white"><img src="images/youtube.svg" alt="" width="16" height="16" class="h-4 w-4 brightness-0 invert"></a>
+  <a href="https://www.tiktok.com/@indosatim3" target="_blank" rel="noopener" aria-label="TikTok" class="flex h-8 w-8 items-center justify-center rounded-full bg-neutral-700 hover:bg-[#ed1c24] focus-visible:ring-2 focus-visible:ring-white"><img src="images/tiktok.svg" alt="" width="16" height="16" class="h-4 w-4 brightness-0 invert"></a>
+</div>
     </div>
   </div>
 </footer>
