@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>IM3: Paket Data, Isi Pulsa &amp; Provider Internet Terbaik</title>
   <meta name="description" content="Recreate halaman utama IM3 Indosat dengan Tailwind CSS untuk Final Project Web Programming UNAI.">
+  <link rel="icon" type="image/png" href="images/ikon-myim3.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Noto+Sans:wght@400;600;700&display=swap" rel="stylesheet">
@@ -85,20 +86,18 @@
 <div id="search" role="dialog" aria-modal="true" aria-label="Search" class="fixed inset-0 z-50 hidden overflow-y-auto bg-white">
   <div class="mx-auto max-w-3xl px-4 py-10">
     <button id="search-close" type="button" aria-label="Close search" class="ml-auto block rounded-full bg-neutral-100 px-4 py-2 text-lg transition duration-200 hover:bg-neutral-200 focus-visible:ring-2 focus-visible:ring-[#ed1c24]">&times;</button>
-    <label for="q" class="sr-only">Kata kunci</label>
-    <input id="q" type="search" placeholder="Ketik kata kunci Anda dan tekan enter untuk mencari" class="mt-6 w-full border-b-2 border-[#ed1c24] py-3 font-['Fredoka'] text-xl outline-none placeholder:text-neutral-400 focus-visible:border-b-4">
-    <p id="populer" class="mt-10 text-xs font-bold tracking-wide text-neutral-500">PENCARIAN POPULER</p>
+    <label for="q" class="sr-only">Keywords</label>
+    <input id="q" type="search" placeholder="Type keywords and press Enter (e.g., paket, 5G, biodata, poster)" class="mt-6 w-full border-b-2 border-[#ed1c24] py-3 font-['Fredoka'] text-xl outline-none placeholder:text-neutral-400 focus-visible:border-b-4">
+    <p id="populer" class="mt-10 text-xs font-bold tracking-wide text-neutral-500">POPULAR SEARCHES</p>
     <ul class="search-chips mt-4 flex flex-wrap gap-3" aria-labelledby="populer">
-      <li><a href="#paket" class="block rounded-full border border-neutral-300 px-4 py-1.5 text-sm transition duration-200 hover:border-[#ed1c24] hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">berita</a></li>
-      <li><a href="#paket" class="block rounded-full border border-neutral-300 px-4 py-1.5 text-sm transition duration-200 hover:border-[#ed1c24] hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">platinum</a></li>
-      <li><a href="#paket" class="block rounded-full border border-neutral-300 px-4 py-1.5 text-sm transition duration-200 hover:border-[#ed1c24] hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">prabayar</a></li>
-      <li><a href="#myim3" class="block rounded-full border border-neutral-300 px-4 py-1.5 text-sm transition duration-200 hover:border-[#ed1c24] hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">myIM3</a></li>
       <li><a href="#paket" class="block rounded-full border border-neutral-300 px-4 py-1.5 text-sm transition duration-200 hover:border-[#ed1c24] hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">paket internet</a></li>
-      <li><a href="#paket" class="block rounded-full border border-neutral-300 px-4 py-1.5 text-sm transition duration-200 hover:border-[#ed1c24] hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">eSIM</a></li>
-      <li><a href="#paket" class="block rounded-full border border-neutral-300 px-4 py-1.5 text-sm transition duration-200 hover:border-[#ed1c24] hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">freedom</a></li>
-      <li><a href="#paket" class="block rounded-full border border-neutral-300 px-4 py-1.5 text-sm transition duration-200 hover:border-[#ed1c24] hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">roam</a></li>
-      <li><a href="#layanan" class="block rounded-full border border-neutral-300 px-4 py-1.5 text-sm transition duration-200 hover:border-[#ed1c24] hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">press release</a></li>
-      <li><a href="#paket" class="block rounded-full border border-neutral-300 px-4 py-1.5 text-sm transition duration-200 hover:border-[#ed1c24] hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">paket nelpon</a></li>
+      <li><a href="#5g" class="block rounded-full border border-neutral-300 px-4 py-1.5 text-sm transition duration-200 hover:border-[#ed1c24] hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">indosat 5G</a></li>
+      <li><a href="#satspam" class="block rounded-full border border-neutral-300 px-4 py-1.5 text-sm transition duration-200 hover:border-[#ed1c24] hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">SATSPAM</a></li>
+      <li><a href="#myim3" class="block rounded-full border border-neutral-300 px-4 py-1.5 text-sm transition duration-200 hover:border-[#ed1c24] hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">myIM3</a></li>
+      <li><a href="biodata.html" class="block rounded-full border border-neutral-300 px-4 py-1.5 text-sm transition duration-200 hover:border-[#ed1c24] hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">biodata</a></li>
+      <li><a href="contact_us.html" class="block rounded-full border border-neutral-300 px-4 py-1.5 text-sm transition duration-200 hover:border-[#ed1c24] hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">contact us</a></li>
+      <li><a href="posts.html" class="block rounded-full border border-neutral-300 px-4 py-1.5 text-sm transition duration-200 hover:border-[#ed1c24] hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">posts API</a></li>
+      <li><a href="freepage.html" class="block rounded-full border border-neutral-300 px-4 py-1.5 text-sm transition duration-200 hover:border-[#ed1c24] hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">poster gallery</a></li>
     </ul>
   </div>
 </div>
@@ -136,7 +135,7 @@
 
     <button id="prev" type="button" aria-label="Slide sebelumnya" class="absolute left-2 top-1/2 hidden h-10 w-10 -translate-y-1/2 rounded-full bg-white/25 text-xl text-white transition duration-200 hover:bg-white/45 focus-visible:ring-2 focus-visible:ring-white md:block">&#8249;</button>
     <button id="next" type="button" aria-label="Slide berikutnya" class="absolute right-2 top-1/2 hidden h-10 w-10 -translate-y-1/2 rounded-full bg-white/25 text-xl text-white transition duration-200 hover:bg-white/45 focus-visible:ring-2 focus-visible:ring-white md:block">&#8250;</button>
-    <div id="dots" class="absolute bottom-2 left-1/2 flex -translate-x-1/2 gap-2"></div>
+    <div id="dots" class="absolute bottom-2.5 left-1/2 flex -translate-x-1/2 gap-2.5"></div>
   </section>
 
   <!-- QUICK ACTION: "Apa yang kamu cari?" -->
@@ -331,7 +330,7 @@
     const d = document.createElement('button');
     d.type = 'button';
     d.setAttribute('aria-label', 'Slide ' + (k + 1));
-    d.className = 'h-2.5 w-2.5 rounded-full bg-white/50 transition duration-200 focus-visible:ring-2 focus-visible:ring-white';
+    d.className = 'h-3 w-3 rounded-full bg-white/50 transition duration-200 focus-visible:ring-2 focus-visible:ring-white';
     d.onclick = () => { go(k); play(); };
     dots.append(d);
   });
@@ -360,6 +359,19 @@
   hero.addEventListener('mouseleave', play);
   hero.addEventListener('focusin', () => clearInterval(timer));
   hero.addEventListener('focusout', play);
+
+  let touchStartX = 0;
+  hero.addEventListener('touchstart', (e) => {
+    touchStartX = e.changedTouches[0].clientX;
+  }, { passive: true });
+  hero.addEventListener('touchend', (e) => {
+    const dx = e.changedTouches[0].clientX - touchStartX;
+    if (Math.abs(dx) > 40) {
+      go(dx < 0 ? cur + 1 : cur - 1);
+      play();
+    }
+  }, { passive: true });
+
   go(0);
   play();
 })();

@@ -88,7 +88,10 @@
     if (e.key === 'Escape') {
       closeMenus();
       const searchEl = $('#search');
-      if (searchEl) searchEl.classList.add('hidden');
+      if (searchEl && !searchEl.classList.contains('hidden')) {
+        searchEl.classList.add('hidden');
+        if ($('#search-btn')) $('#search-btn').focus();
+      }
     }
   });
 
@@ -124,20 +127,33 @@
   const searchInput = $('#q');
   const closeSearch = () => searchModal && searchModal.classList.add('hidden');
 
+  const searchTarget = (q) => {
+    if (/biodata|profil|profile|nim|daniel/i.test(q)) return 'biodata.html';
+    if (/contact|hubungi|registrasi|form/i.test(q)) return 'contact_us.html';
+    if (/post|api|fetch|json/i.test(q)) return 'posts.html';
+    if (/free|poster|gallery|galeri|portfolio|musik|music/i.test(q)) return 'freepage.html';
+    return target(q);
+  };
+
   if (searchBtn && searchModal) {
     searchBtn.addEventListener('click', () => {
       searchModal.classList.remove('hidden');
       if (searchInput) searchInput.focus();
     });
   }
-  if (searchClose) searchClose.addEventListener('click', closeSearch);
+  if (searchClose) {
+    searchClose.addEventListener('click', () => {
+      closeSearch();
+      if (searchBtn) searchBtn.focus();
+    });
+  }
   $$('.search-chips a').forEach((a) => a.addEventListener('click', closeSearch));
   if (searchInput) {
     searchInput.addEventListener('keydown', (e) => {
       if (e.key === 'Enter' && searchInput.value.trim()) {
         e.preventDefault();
         closeSearch();
-        window.location.href = target(searchInput.value.trim());
+        window.location.href = searchTarget(searchInput.value.trim());
       }
     });
   }
