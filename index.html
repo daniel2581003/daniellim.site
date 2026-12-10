@@ -4,71 +4,101 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>IM3: Paket Data, Isi Pulsa &amp; Provider Internet Terbaik</title>
-  <meta name="description" content="Recreate halaman utama IM3 Indosat untuk latihan Tailwind CSS.">
+  <meta name="description" content="Recreate halaman utama IM3 Indosat dengan Tailwind CSS untuk Final Project Web Programming UNAI.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Noto+Sans:wght@400;600;700&display=swap" rel="stylesheet">
   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
-<body id="top" class="font-['Noto_Sans'] text-[#212529] antialiased">
-<a href="#konten" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-[60] focus:bg-white focus:px-4 focus:py-2 focus:text-[#ed1c24]">Lewati ke konten utama</a>
+<body id="top" data-page="home" class="overflow-x-hidden font-['Noto_Sans'] text-[#212529] antialiased">
+<a href="#konten" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-[60] focus:bg-white focus:px-4 focus:py-2 focus:text-[#ed1c24]">Skip to main content</a>
 
-<header class="sticky top-0 z-40 bg-white">
-  <div class="mx-auto flex max-w-[1140px] items-center justify-between px-4 pt-2 text-xs text-neutral-600">
-    <ul class="flex gap-5"><li><a href="#layanan" class="hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">Bisnis</a></li><li><a href="#layanan" class="hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">Perusahaan</a></li></ul>
-    <ul class="flex items-center gap-5">
-      <li class="hidden md:block"><a href="#paket" class="hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">Gerai Online</a></li>
-      <li class="hidden md:block"><a href="#bantuan" class="hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">Bantuan</a></li>
-      <li class="hidden md:block"><a href="#layanan" class="hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">Blog</a></li>
-      <li class="hidden md:block"><a href="#bantuan" class="hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">Lokasi Gerai</a></li>
-      <li class="flex items-center gap-2"><a href="#top" class="text-[#ed1c24]" aria-current="true">ID</a><span class="h-3 border-l border-neutral-300"></span><a href="#top" class="hover:text-[#ed1c24]">EN</a></li>
-    </ul>
+<header class="sticky top-0 z-40 border-b border-neutral-200 bg-white shadow-xs">
+  <div class="border-b border-neutral-100 bg-neutral-50/80">
+    <div class="mx-auto flex max-w-[1140px] flex-wrap items-center justify-between gap-2 px-4 py-1.5 text-xs text-neutral-600">
+      <ul class="flex flex-wrap items-center gap-3 sm:gap-5">
+        <li class="hidden md:block"><a href="#layanan" class="transition-colors duration-200 hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">Bisnis</a></li>
+        <li class="hidden md:block"><a href="#layanan" class="transition-colors duration-200 hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">Perusahaan</a></li>
+        <li><a href="https://fti.unai.edu/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 font-semibold text-neutral-800 transition-colors duration-200 hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">FTI UNAI <span aria-hidden="true" class="text-[10px]">&#8599;</span></a></li>
+        <li><a href="https://unai.edu/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 font-semibold text-neutral-800 transition-colors duration-200 hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">UNAI Website <span aria-hidden="true" class="text-[10px]">&#8599;</span></a></li>
+      </ul>
+      <ul class="flex items-center gap-4 sm:gap-5">
+        <li class="hidden lg:block"><a href="#paket" class="transition-colors duration-200 hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">Gerai Online</a></li>
+        <li class="hidden lg:block"><a href="#bantuan" class="transition-colors duration-200 hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">Bantuan</a></li>
+        <li class="hidden lg:block"><a href="#layanan" class="transition-colors duration-200 hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">Blog</a></li>
+        <li class="hidden lg:block"><a href="#bantuan" class="transition-colors duration-200 hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">Lokasi Gerai</a></li>
+        <li class="flex items-center gap-2"><a href="#top" class="font-semibold text-[#ed1c24]" aria-current="true">ID</a><span class="h-3 border-l border-neutral-300"></span><a href="#top" class="transition-colors duration-200 hover:text-[#ed1c24]">EN</a></li>
+      </ul>
+    </div>
   </div>
 
-  <div class="mx-auto flex max-w-[1140px] items-center justify-between gap-3 px-4 py-3 md:py-4">
-    <button id="menu-btn" type="button" aria-controls="menu" aria-expanded="false" aria-label="Buka menu" class="rounded p-2 focus-visible:ring-2 focus-visible:ring-[#ed1c24] md:hidden">
+  <div class="mx-auto flex max-w-[1140px] items-center justify-between gap-3 px-4 py-3 lg:py-3.5">
+    <button id="menu-btn" type="button" aria-controls="menu" aria-expanded="false" aria-label="Open menu" class="rounded-lg p-2 transition-colors duration-200 hover:bg-neutral-100 focus-visible:ring-2 focus-visible:ring-[#ed1c24] lg:hidden">
       <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
     </button>
-    <a href="#top" class="focus-visible:ring-2 focus-visible:ring-[#ed1c24]"><img src="images/logo-im3.png" alt="Logo IM3, Simpel. Jujur. Transparan" width="700" height="390" class="h-9 w-auto md:h-10"></a>
+    <a href="index.html" class="shrink-0 focus-visible:ring-2 focus-visible:ring-[#ed1c24]"><img src="images/logo-im3.png" alt="Logo IM3, Simpel. Jujur. Transparan" width="700" height="390" class="h-9 w-auto md:h-10"></a>
 
-    <nav id="menu" aria-label="Navigasi utama" class="absolute left-0 top-full hidden max-h-[80vh] w-full overflow-y-auto border-t border-neutral-200 bg-white shadow-lg md:static md:flex md:max-h-none md:w-auto md:flex-1 md:overflow-visible md:border-0 md:pl-6 md:shadow-none">
-      <ul class="flex flex-col md:flex-row md:items-center md:gap-5">
-        <li data-menu="hot"><button type="button" aria-expanded="false" class="flex w-full items-center justify-between gap-1 px-4 py-3 font-['Fredoka'] text-[13px] font-semibold hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24] md:px-0">What's Hot 🔥 <span aria-hidden="true">&#9662;</span></button></li>
-        <li data-menu="produk"><button type="button" aria-expanded="false" class="flex w-full items-center justify-between gap-1 px-4 py-3 font-['Fredoka'] text-[13px] font-semibold hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24] md:px-0">Produk &amp; Paket <span aria-hidden="true">&#9662;</span></button></li>
-        <li><a href="#layanan" class="block px-4 py-3 font-['Fredoka'] text-[13px] font-semibold hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24] md:px-0">Digital Lifestyle</a></li>
-        <li><a href="#paket" class="block px-4 py-3 font-['Fredoka'] text-[13px] font-semibold hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24] md:px-0">Promo</a></li>
-        <li data-menu="myim3"><button type="button" aria-expanded="false" class="flex w-full items-center justify-between gap-1 px-4 py-3 font-['Fredoka'] text-[13px] font-semibold hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24] md:px-0">myIM3 <span aria-hidden="true">&#9662;</span></button></li>
-        <li data-menu="shop"><button type="button" aria-expanded="false" class="flex w-full items-center justify-between gap-1 px-4 py-3 font-['Fredoka'] text-[13px] font-semibold hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24] md:px-0">Shop <span aria-hidden="true">&#9662;</span></button></li>
-        <li class="flex gap-2 px-4 pb-4 md:hidden"><a href="#myim3" class="flex-1 rounded-full bg-[#ed1c24] py-2.5 text-center text-xs font-bold text-white">MASUK</a><a href="#myim3" class="flex-1 rounded-full border border-[#ed1c24] py-2.5 text-center text-xs font-bold text-[#ed1c24]">DAFTAR</a></li>
+    <nav id="menu" aria-label="Main navigation" class="absolute left-0 top-full hidden max-h-[80vh] w-full overflow-y-auto border-t border-neutral-200 bg-white shadow-lg lg:static lg:flex lg:max-h-none lg:w-auto lg:flex-1 lg:overflow-visible lg:border-0 lg:pl-6 lg:shadow-none">
+      <ul class="flex flex-col lg:flex-row lg:items-center lg:gap-5">
+        <li class="border-b border-neutral-100 bg-neutral-50/70 px-4 py-2.5 md:hidden">
+          <p class="mb-2 text-[11px] font-bold uppercase tracking-wider text-neutral-500">Project Pages</p>
+          <div class="grid grid-cols-2 gap-2">
+            <a href="index.html" aria-current="page" class="rounded-lg bg-[#ed1c24] px-3 py-2 text-center font-['Fredoka'] text-xs font-semibold text-white">Home</a>
+            <a href="biodata.html" class="rounded-lg border border-neutral-200 bg-white px-3 py-2 text-center font-['Fredoka'] text-xs font-semibold text-neutral-700 hover:border-[#ed1c24] hover:text-[#ed1c24]">Biodata</a>
+            <a href="contact_us.html" class="rounded-lg border border-neutral-200 bg-white px-3 py-2 text-center font-['Fredoka'] text-xs font-semibold text-neutral-700 hover:border-[#ed1c24] hover:text-[#ed1c24]">Contact Us</a>
+            <a href="posts.html" class="rounded-lg border border-neutral-200 bg-white px-3 py-2 text-center font-['Fredoka'] text-xs font-semibold text-neutral-700 hover:border-[#ed1c24] hover:text-[#ed1c24]">Posts</a>
+            <a href="freepage.html" class="col-span-2 rounded-lg border border-neutral-200 bg-white px-3 py-2 text-center font-['Fredoka'] text-xs font-semibold text-neutral-700 hover:border-[#ed1c24] hover:text-[#ed1c24]">Free Page</a>
+          </div>
+        </li>
+        <li data-menu="hot"><button type="button" aria-expanded="false" class="flex w-full items-center justify-between gap-1 px-4 py-3 font-['Fredoka'] text-[13px] font-semibold transition-colors duration-200 hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24] lg:px-0">What's Hot 🔥 <span aria-hidden="true">&#9662;</span></button></li>
+        <li data-menu="produk"><button type="button" aria-expanded="false" class="flex w-full items-center justify-between gap-1 px-4 py-3 font-['Fredoka'] text-[13px] font-semibold transition-colors duration-200 hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24] lg:px-0">Produk &amp; Paket <span aria-hidden="true">&#9662;</span></button></li>
+        <li><a href="#layanan" class="block px-4 py-3 font-['Fredoka'] text-[13px] font-semibold transition-colors duration-200 hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24] lg:px-0">Digital Lifestyle</a></li>
+        <li><a href="#paket" class="block px-4 py-3 font-['Fredoka'] text-[13px] font-semibold transition-colors duration-200 hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24] lg:px-0">Promo</a></li>
+        <li data-menu="myim3"><button type="button" aria-expanded="false" class="flex w-full items-center justify-between gap-1 px-4 py-3 font-['Fredoka'] text-[13px] font-semibold transition-colors duration-200 hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24] lg:px-0">myIM3 <span aria-hidden="true">&#9662;</span></button></li>
+        <li data-menu="shop"><button type="button" aria-expanded="false" class="flex w-full items-center justify-between gap-1 px-4 py-3 font-['Fredoka'] text-[13px] font-semibold transition-colors duration-200 hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24] lg:px-0">Shop <span aria-hidden="true">&#9662;</span></button></li>
+        <li class="flex gap-2 px-4 py-4 lg:hidden"><a href="#myim3" class="flex-1 rounded-full bg-[#ed1c24] py-2.5 text-center text-xs font-bold text-white transition duration-200 active:scale-95">MASUK</a><a href="#myim3" class="flex-1 rounded-full border border-[#ed1c24] py-2.5 text-center text-xs font-bold text-[#ed1c24] transition duration-200 active:scale-95">DAFTAR</a></li>
       </ul>
     </nav>
 
     <div class="flex items-center gap-2">
-      <a href="#myim3" class="hidden rounded-full bg-[#ed1c24] px-9 py-2.5 text-xs font-bold text-white hover:bg-[#c4141b] focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[#ed1c24] md:inline-block">MASUK</a>
-      <a href="#myim3" class="hidden rounded-full border border-[#ed1c24] px-9 py-2.5 text-xs font-bold text-[#ed1c24] hover:bg-red-50 focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[#ed1c24] md:inline-block">DAFTAR</a>
-      <a href="#myim3" aria-label="Akun saya" class="rounded-full p-2 focus-visible:ring-2 focus-visible:ring-[#ed1c24] md:hidden"><svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></a>
-      <button id="search-btn" type="button" aria-label="Buka pencarian" class="flex h-10 w-10 items-center justify-center rounded-full bg-neutral-100 hover:bg-neutral-200 focus-visible:ring-2 focus-visible:ring-[#ed1c24]"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
+      <a href="#myim3" class="hidden rounded-full bg-[#ed1c24] px-7 py-2.5 text-xs font-bold text-white transition duration-200 ease-out hover:bg-[#c4141b] active:scale-95 focus-visible:ring-2 focus-visible:ring-[#ed1c24] focus-visible:ring-offset-2 lg:inline-block">MASUK</a>
+      <a href="#myim3" class="hidden rounded-full border border-[#ed1c24] px-7 py-2.5 text-xs font-bold text-[#ed1c24] transition duration-200 ease-out hover:bg-red-50 active:scale-95 focus-visible:ring-2 focus-visible:ring-[#ed1c24] focus-visible:ring-offset-2 lg:inline-block">DAFTAR</a>
+      <a href="#myim3" aria-label="My account" class="rounded-full p-2 transition-colors duration-200 hover:bg-neutral-100 focus-visible:ring-2 focus-visible:ring-[#ed1c24] lg:hidden"><svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></a>
+      <button id="search-btn" type="button" aria-label="Open search" class="flex h-10 w-10 items-center justify-center rounded-full bg-neutral-100 transition duration-200 ease-out hover:bg-neutral-200 active:scale-95 focus-visible:ring-2 focus-visible:ring-[#ed1c24]"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
     </div>
   </div>
+
+  <nav aria-label="Project pages navigation" class="hidden border-t border-neutral-100 bg-[#ffd600]/20 md:block">
+    <div class="mx-auto flex max-w-[1140px] items-center justify-between px-4 py-2">
+      <span class="text-[11px] font-bold uppercase tracking-wider text-neutral-500">Project Navigation</span>
+      <ul class="flex items-center gap-2">
+        <li><a href="index.html" aria-current="page" class="rounded-full bg-[#ed1c24] px-4 py-1 font-['Fredoka'] text-xs font-semibold text-white shadow-xs transition duration-200">Home</a></li>
+        <li><a href="biodata.html" class="rounded-full px-4 py-1 font-['Fredoka'] text-xs font-semibold text-neutral-700 transition duration-200 hover:bg-white hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">Biodata</a></li>
+        <li><a href="contact_us.html" class="rounded-full px-4 py-1 font-['Fredoka'] text-xs font-semibold text-neutral-700 transition duration-200 hover:bg-white hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">Contact Us</a></li>
+        <li><a href="posts.html" class="rounded-full px-4 py-1 font-['Fredoka'] text-xs font-semibold text-neutral-700 transition duration-200 hover:bg-white hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">Posts</a></li>
+        <li><a href="freepage.html" class="rounded-full px-4 py-1 font-['Fredoka'] text-xs font-semibold text-neutral-700 transition duration-200 hover:bg-white hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">Free Page</a></li>
+      </ul>
+    </div>
+  </nav>
 </header>
 
-<div id="search" role="dialog" aria-modal="true" aria-label="Pencarian" class="fixed inset-0 z-50 hidden overflow-y-auto bg-white">
+<div id="search" role="dialog" aria-modal="true" aria-label="Search" class="fixed inset-0 z-50 hidden overflow-y-auto bg-white">
   <div class="mx-auto max-w-3xl px-4 py-10">
-    <button id="search-close" type="button" aria-label="Tutup pencarian" class="ml-auto block rounded-full bg-neutral-100 px-4 py-2 text-lg focus-visible:ring-2 focus-visible:ring-[#ed1c24]">&times;</button>
+    <button id="search-close" type="button" aria-label="Close search" class="ml-auto block rounded-full bg-neutral-100 px-4 py-2 text-lg transition duration-200 hover:bg-neutral-200 focus-visible:ring-2 focus-visible:ring-[#ed1c24]">&times;</button>
     <label for="q" class="sr-only">Kata kunci</label>
     <input id="q" type="search" placeholder="Ketik kata kunci Anda dan tekan enter untuk mencari" class="mt-6 w-full border-b-2 border-[#ed1c24] py-3 font-['Fredoka'] text-xl outline-none placeholder:text-neutral-400 focus-visible:border-b-4">
     <p id="populer" class="mt-10 text-xs font-bold tracking-wide text-neutral-500">PENCARIAN POPULER</p>
     <ul class="search-chips mt-4 flex flex-wrap gap-3" aria-labelledby="populer">
-      <li><a href="#paket" class="block rounded-full border border-neutral-300 px-4 py-1.5 text-sm hover:border-[#ed1c24] hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">berita</a></li>
-      <li><a href="#paket" class="block rounded-full border border-neutral-300 px-4 py-1.5 text-sm hover:border-[#ed1c24] hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">platinum</a></li>
-      <li><a href="#paket" class="block rounded-full border border-neutral-300 px-4 py-1.5 text-sm hover:border-[#ed1c24] hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">prabayar</a></li>
-      <li><a href="#myim3" class="block rounded-full border border-neutral-300 px-4 py-1.5 text-sm hover:border-[#ed1c24] hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">myIM3</a></li>
-      <li><a href="#paket" class="block rounded-full border border-neutral-300 px-4 py-1.5 text-sm hover:border-[#ed1c24] hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">paket internet</a></li>
-      <li><a href="#paket" class="block rounded-full border border-neutral-300 px-4 py-1.5 text-sm hover:border-[#ed1c24] hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">eSIM</a></li>
-      <li><a href="#paket" class="block rounded-full border border-neutral-300 px-4 py-1.5 text-sm hover:border-[#ed1c24] hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">freedom</a></li>
-      <li><a href="#paket" class="block rounded-full border border-neutral-300 px-4 py-1.5 text-sm hover:border-[#ed1c24] hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">roam</a></li>
-      <li><a href="#layanan" class="block rounded-full border border-neutral-300 px-4 py-1.5 text-sm hover:border-[#ed1c24] hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">press release</a></li>
-      <li><a href="#paket" class="block rounded-full border border-neutral-300 px-4 py-1.5 text-sm hover:border-[#ed1c24] hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">paket nelpon</a></li>
+      <li><a href="#paket" class="block rounded-full border border-neutral-300 px-4 py-1.5 text-sm transition duration-200 hover:border-[#ed1c24] hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">berita</a></li>
+      <li><a href="#paket" class="block rounded-full border border-neutral-300 px-4 py-1.5 text-sm transition duration-200 hover:border-[#ed1c24] hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">platinum</a></li>
+      <li><a href="#paket" class="block rounded-full border border-neutral-300 px-4 py-1.5 text-sm transition duration-200 hover:border-[#ed1c24] hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">prabayar</a></li>
+      <li><a href="#myim3" class="block rounded-full border border-neutral-300 px-4 py-1.5 text-sm transition duration-200 hover:border-[#ed1c24] hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">myIM3</a></li>
+      <li><a href="#paket" class="block rounded-full border border-neutral-300 px-4 py-1.5 text-sm transition duration-200 hover:border-[#ed1c24] hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">paket internet</a></li>
+      <li><a href="#paket" class="block rounded-full border border-neutral-300 px-4 py-1.5 text-sm transition duration-200 hover:border-[#ed1c24] hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">eSIM</a></li>
+      <li><a href="#paket" class="block rounded-full border border-neutral-300 px-4 py-1.5 text-sm transition duration-200 hover:border-[#ed1c24] hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">freedom</a></li>
+      <li><a href="#paket" class="block rounded-full border border-neutral-300 px-4 py-1.5 text-sm transition duration-200 hover:border-[#ed1c24] hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">roam</a></li>
+      <li><a href="#layanan" class="block rounded-full border border-neutral-300 px-4 py-1.5 text-sm transition duration-200 hover:border-[#ed1c24] hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">press release</a></li>
+      <li><a href="#paket" class="block rounded-full border border-neutral-300 px-4 py-1.5 text-sm transition duration-200 hover:border-[#ed1c24] hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">paket nelpon</a></li>
     </ul>
   </div>
 </div>
@@ -77,46 +107,46 @@
   <h1 class="sr-only">IM3: Paket Data, Isi Pulsa dan Provider Internet Terbaik</h1>
 
   <section aria-roledescription="carousel" aria-label="Banner promo" class="relative h-[200px] overflow-hidden bg-black sm:h-[260px] md:h-[388px]">
+    <div data-slide class="absolute inset-0 transition-opacity duration-500">
+      <a href="#paket" class="block h-full w-full focus-visible:ring-4 focus-visible:ring-inset focus-visible:ring-white">
+        <picture>
+          <source media="(min-width: 768px)" srcset="images/banner-1.jpg">
+          <img src="images/banner-1-m.jpg" alt="Internet lancar, hidup lebih simpel. Pilih paket data sesuai kebutuhanmu, kuota besar harga bersahabat." width="800" height="400" class="h-full w-full object-cover">
+        </picture>
+      </a>
+    </div>
 
-  <div data-slide class="absolute inset-0 transition-opacity duration-500">
-    <a href="#paket" class="block h-full w-full focus-visible:ring-4 focus-visible:ring-inset focus-visible:ring-white">
-      <picture>
-        <source media="(min-width: 768px)" srcset="images/banner-1.jpg">
-        <img src="images/banner-1-m.jpg" alt="Internet lancar, hidup lebih simpel. Pilih paket data sesuai kebutuhanmu, kuota besar harga bersahabat." width="800" height="400" class="h-full w-full object-cover">
-      </picture>
-    </a>
-  </div>
+    <div data-slide class="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-500" aria-hidden="true">
+      <a href="#5g" tabindex="-1" class="block h-full w-full focus-visible:ring-4 focus-visible:ring-inset focus-visible:ring-white">
+        <picture>
+          <source media="(min-width: 768px)" srcset="images/banner-2.jpg">
+          <img src="images/banner-2-m.jpg" alt="Streaming tanpa buffer. Nonton, video call, dan main game terasa lebih responsif di jaringan 5G." width="800" height="400" loading="lazy" class="h-full w-full object-cover">
+        </picture>
+      </a>
+    </div>
 
-  <div data-slide class="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-500" aria-hidden="true">
-    <a href="#5g" tabindex="-1" class="block h-full w-full focus-visible:ring-4 focus-visible:ring-inset focus-visible:ring-white">
-      <picture>
-        <source media="(min-width: 768px)" srcset="images/banner-2.jpg">
-        <img src="images/banner-2-m.jpg" alt="Streaming tanpa buffer. Nonton, video call, dan main game terasa lebih responsif di jaringan 5G." width="800" height="400" loading="lazy" class="h-full w-full object-cover">
-      </picture>
-    </a>
-  </div>
+    <div data-slide class="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-500" aria-hidden="true">
+      <a href="#satspam" tabindex="-1" class="block h-full w-full focus-visible:ring-4 focus-visible:ring-inset focus-visible:ring-white">
+        <picture>
+          <source media="(min-width: 768px)" srcset="images/banner-3.jpg">
+          <img src="images/banner-3-m.jpg" alt="Waspada nomor modus. Kenali ciri penipuan lewat SMS dan telepon, jangan bagikan kode OTP." width="800" height="400" loading="lazy" class="h-full w-full object-cover">
+        </picture>
+      </a>
+    </div>
 
-  <div data-slide class="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-500" aria-hidden="true">
-    <a href="#satspam" tabindex="-1" class="block h-full w-full focus-visible:ring-4 focus-visible:ring-inset focus-visible:ring-white">
-      <picture>
-        <source media="(min-width: 768px)" srcset="images/banner-3.jpg">
-        <img src="images/banner-3-m.jpg" alt="Waspada nomor modus. Kenali ciri penipuan lewat SMS dan telepon, jangan bagikan kode OTP." width="800" height="400" loading="lazy" class="h-full w-full object-cover">
-      </picture>
-    </a>
-  </div>
-    <button id="prev" type="button" aria-label="Slide sebelumnya" class="absolute left-2 top-1/2 hidden h-10 w-10 -translate-y-1/2 rounded-full bg-white/20 text-xl hover:bg-white/40 focus-visible:ring-2 focus-visible:ring-white md:block">&#8249;</button>
-    <button id="next" type="button" aria-label="Slide berikutnya" class="absolute right-2 top-1/2 hidden h-10 w-10 -translate-y-1/2 rounded-full bg-white/20 text-xl hover:bg-white/40 focus-visible:ring-2 focus-visible:ring-white md:block">&#8250;</button>
+    <button id="prev" type="button" aria-label="Slide sebelumnya" class="absolute left-2 top-1/2 hidden h-10 w-10 -translate-y-1/2 rounded-full bg-white/25 text-xl text-white transition duration-200 hover:bg-white/45 focus-visible:ring-2 focus-visible:ring-white md:block">&#8249;</button>
+    <button id="next" type="button" aria-label="Slide berikutnya" class="absolute right-2 top-1/2 hidden h-10 w-10 -translate-y-1/2 rounded-full bg-white/25 text-xl text-white transition duration-200 hover:bg-white/45 focus-visible:ring-2 focus-visible:ring-white md:block">&#8250;</button>
     <div id="dots" class="absolute bottom-2 left-1/2 flex -translate-x-1/2 gap-2"></div>
   </section>
 
-  <!-- QUICK ACTION: "Apa yang kamu cari?" (baris di desktop, 4 kolom di mobile) -->
+  <!-- QUICK ACTION: "Apa yang kamu cari?" -->
   <section aria-labelledby="cari" class="mx-auto flex max-w-[1140px] flex-col gap-6 px-4 py-8 md:flex-row md:items-center md:gap-10 md:py-12">
     <h2 id="cari" class="text-center font-['Fredoka'] text-lg font-semibold md:w-56 md:shrink-0 md:text-left md:text-[28px] md:leading-tight">Apa yang kamu cari?</h2>
     <ul class="grid flex-1 grid-cols-4 gap-2 text-center text-xs font-semibold md:gap-4 md:text-left md:text-base">
-      <li><a href="#paket" class="flex flex-col items-center gap-2 hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24] md:flex-row md:gap-3"><span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[#ed1c24] text-white md:h-14 md:w-14" aria-hidden="true"><svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l4 4v14H7z"/><path d="M10 15.5a2 2 0 1 1 4 0 2 2 0 0 1-4 0M10 15.5h4"/></svg></span><span>Beli eSIM dan SIM</span></a></li>
-      <li><a href="#paket" class="flex flex-col items-center gap-2 hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24] md:flex-row md:gap-3"><span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[#ed1c24] text-white md:h-14 md:w-14" aria-hidden="true"><svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l4 4v14H7z"/><path d="m10 14 2 2 3-4"/></svg></span><span>Aktivasi Kartu Perdana</span></a></li>
-      <li><a href="#paket" class="flex flex-col items-center gap-2 hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24] md:flex-row md:gap-3"><span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[#ed1c24] text-white md:h-14 md:w-14" aria-hidden="true"><svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 10a10 10 0 0 1 14 0M8 13a6 6 0 0 1 8 0"/><path d="M4 17h16v3H4z"/></svg></span><span>Beli Paket Data</span></a></li>
-      <li><a href="#paket" class="flex flex-col items-center gap-2 hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24] md:flex-row md:gap-3"><span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[#ed1c24] text-white md:h-14 md:w-14" aria-hidden="true"><svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M12 9v6M9 12h6"/></svg></span><span>Isi Ulang Pulsa</span></a></li>
+      <li><a href="#paket" class="group flex flex-col items-center gap-2 transition-colors duration-200 hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24] md:flex-row md:gap-3"><span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[#ed1c24] text-white transition-transform duration-200 ease-out group-hover:scale-110 md:h-14 md:w-14" aria-hidden="true"><svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l4 4v14H7z"/><path d="M10 15.5a2 2 0 1 1 4 0 2 2 0 0 1-4 0M10 15.5h4"/></svg></span><span>Beli eSIM dan SIM</span></a></li>
+      <li><a href="#paket" class="group flex flex-col items-center gap-2 transition-colors duration-200 hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24] md:flex-row md:gap-3"><span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[#ed1c24] text-white transition-transform duration-200 ease-out group-hover:scale-110 md:h-14 md:w-14" aria-hidden="true"><svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l4 4v14H7z"/><path d="m10 14 2 2 3-4"/></svg></span><span>Aktivasi Kartu Perdana</span></a></li>
+      <li><a href="#paket" class="group flex flex-col items-center gap-2 transition-colors duration-200 hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24] md:flex-row md:gap-3"><span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[#ed1c24] text-white transition-transform duration-200 ease-out group-hover:scale-110 md:h-14 md:w-14" aria-hidden="true"><svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 10a10 10 0 0 1 14 0M8 13a6 6 0 0 1 8 0"/><path d="M4 17h16v3H4z"/></svg></span><span>Beli Paket Data</span></a></li>
+      <li><a href="#paket" class="group flex flex-col items-center gap-2 transition-colors duration-200 hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24] md:flex-row md:gap-3"><span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[#ed1c24] text-white transition-transform duration-200 ease-out group-hover:scale-110 md:h-14 md:w-14" aria-hidden="true"><svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M12 9v6M9 12h6"/></svg></span><span>Isi Ulang Pulsa</span></a></li>
     </ul>
   </section>
 
@@ -125,11 +155,11 @@
     <div>
       <h2 class="font-['Fredoka'] text-2xl font-semibold leading-snug md:text-[28px]">Provider Internet Seluler Terbaik Dengan Solusi Simpel IM3</h2>
       <p class="mt-5 text-justify text-sm leading-relaxed text-neutral-700 md:text-[15px]">Sebagai provider internet terbaik untuk Indonesia, IM3 bikin semuanya lebih simpel, mudah, kapan aja, di mana aja. Mulai paket Freedom Internet dengan 100% kuota utama didukung jaringan kuat, luas, dan stabil, sampai paket data SimpelRoam buat koneksi internet di luar negeri.</p>
-      <a href="#paket" class="mt-6 inline-block rounded-full bg-[#ed1c24] px-6 py-2.5 text-xs font-bold text-white hover:bg-[#c4141b] focus-visible:ring-2 focus-visible:ring-[#ed1c24] focus-visible:ring-offset-2">SELENGKAPNYA</a>
+      <a href="#paket" class="mt-6 inline-block rounded-full bg-[#ed1c24] px-6 py-2.5 text-xs font-bold text-white transition duration-200 ease-out hover:bg-[#c4141b] active:scale-95 focus-visible:ring-2 focus-visible:ring-[#ed1c24] focus-visible:ring-offset-2">SELENGKAPNYA</a>
     </div>
-    <div class="overflow-hidden rounded-2xl bg-black shadow-md">
-  <iframe class="aspect-video w-full" src="https://www.youtube-nocookie.com/embed/RLkEOz3gX7Y" title="Video IM3: Simpelnya IM3, Simpelin Hidupmu" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-</div>
+    <div class="overflow-hidden rounded-2xl bg-black shadow-md transition duration-300 ease-out hover:shadow-xl">
+      <iframe class="aspect-video w-full" src="https://www.youtube-nocookie.com/embed/RLkEOz3gX7Y" title="Video IM3: Simpelnya IM3, Simpelin Hidupmu" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
   </section>
 
   <!-- 5G -->
@@ -141,7 +171,7 @@
     <div class="order-1 md:order-2">
       <h2 class="font-['Fredoka'] text-2xl font-semibold leading-snug md:text-[28px]">Rasakan Internetan Begitu Nyata</h2>
       <p class="mt-5 text-sm leading-relaxed text-neutral-700 md:text-[15px]">IM3 dengan Indosat 5G bikin setiap aktivitas digital terasa lebih lancar, responsif, dan nyata. Streaming? Full baper tanpa buffer. Video call? Berasa lagi di depan muka. Prompt AI? Baru send, langsung jadi. Karena saat koneksinya lebih maksimal, pengalaman internetan akan terasa begitu nyata.</p>
-      <a href="#satspam" class="mt-6 inline-block rounded-full bg-[#ed1c24] px-6 py-2.5 text-xs font-bold text-white hover:bg-[#c4141b] focus-visible:ring-2 focus-visible:ring-[#ed1c24] focus-visible:ring-offset-2">SELENGKAPNYA</a>
+      <a href="#satspam" class="mt-6 inline-block rounded-full bg-[#ed1c24] px-6 py-2.5 text-xs font-bold text-white transition duration-200 ease-out hover:bg-[#c4141b] active:scale-95 focus-visible:ring-2 focus-visible:ring-[#ed1c24] focus-visible:ring-offset-2">SELENGKAPNYA</a>
     </div>
   </section>
 
@@ -150,11 +180,11 @@
     <div class="order-2 md:order-1">
       <h2 class="font-['Fredoka'] text-2xl font-semibold leading-snug md:text-[28px]">Nomor Modus No More dengan IM3 SATSPAM - Anti Spam &amp; Scam</h2>
       <p class="mt-5 text-sm leading-relaxed text-neutral-700 md:text-[15px]">Perkenalkan IM3 SATSPAM (Satuan Anti Scam dan Spam) fitur proteksi real-time dari Indosat IM3 yang secara otomatis mendeteksi, menyaring, dan memperingatkan dari potensi penipuan lewat SMS maupun panggilan telepon nomor modus tidak dikenal.</p>
-      <a href="#paket" class="mt-6 inline-block rounded-full bg-[#ed1c24] px-6 py-2.5 text-xs font-bold text-white hover:bg-[#c4141b] focus-visible:ring-2 focus-visible:ring-[#ed1c24] focus-visible:ring-offset-2">SELENGKAPNYA</a>
+      <a href="#paket" class="mt-6 inline-block rounded-full bg-[#ed1c24] px-6 py-2.5 text-xs font-bold text-white transition duration-200 ease-out hover:bg-[#c4141b] active:scale-95 focus-visible:ring-2 focus-visible:ring-[#ed1c24] focus-visible:ring-offset-2">SELENGKAPNYA</a>
     </div>
-   <div class="order-1 overflow-hidden rounded-2xl bg-black shadow-md md:order-2">
-  <iframe class="aspect-video w-full" src="https://www.youtube-nocookie.com/embed/VG4JkC1sr4Q" title="Video IM3 SATSPAM: Nomor Modus No More" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-</div>
+    <div class="order-1 overflow-hidden rounded-2xl bg-black shadow-md transition duration-300 ease-out hover:shadow-xl md:order-2">
+      <iframe class="aspect-video w-full" src="https://www.youtube-nocookie.com/embed/VG4JkC1sr4Q" title="Video IM3 SATSPAM: Nomor Modus No More" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
   </section>
 
   <!-- PAKET -->
@@ -162,17 +192,23 @@
     <div class="mx-auto max-w-[1140px] px-4">
       <h2 class="mx-auto max-w-xl text-center font-['Fredoka'] text-2xl font-semibold leading-snug md:text-[28px]">Tunggu Apalagi? Nikmati Gaya Hidup Digital dengan Paket Internet IM3!</h2>
       <div class="mt-8 grid gap-6 md:grid-cols-2">
-        <article class="flex min-h-[190px] justify-between gap-2 overflow-hidden rounded-2xl bg-white p-5 shadow-md">
-          <div class="flex flex-col justify-between"><div><h3 class="font-['Fredoka'] text-lg font-semibold leading-snug">IM3 Prabayar membuat harimu lebih menyenangkan</h3><p class="mt-3 text-sm text-neutral-600">Get your <span class="text-[#ed1c24]">Prepaid SIM Card</span> now</p></div><a href="#myim3" class="mt-4 w-fit rounded-full bg-[#ed1c24] px-5 py-2.5 text-xs font-bold text-white hover:bg-[#c4141b] focus-visible:ring-2 focus-visible:ring-[#ed1c24] focus-visible:ring-offset-2">PESAN SEKARANG</a></div>
+        <article class="flex min-h-[190px] justify-between gap-2 overflow-hidden rounded-2xl bg-white p-5 shadow-md transition duration-300 ease-out hover:-translate-y-1 hover:shadow-lg">
+          <div class="flex min-w-0 flex-1 flex-col justify-between">
+            <div>
+              <h3 class="font-['Fredoka'] text-lg font-semibold leading-snug">IM3 Prabayar membuat harimu lebih menyenangkan</h3>
+              <p class="mt-3 text-sm text-neutral-600">Get your <span class="text-[#ed1c24]">Prepaid SIM Card</span> now</p>
+            </div>
+            <a href="#myim3" class="mt-4 w-fit rounded-full bg-[#ed1c24] px-4 py-2.5 text-xs font-bold text-white transition duration-200 ease-out hover:bg-[#c4141b] active:scale-95 focus-visible:ring-2 focus-visible:ring-[#ed1c24] focus-visible:ring-offset-2 sm:px-5">PESAN SEKARANG</a>
+          </div>
           <img src="images/prabayar.png" alt="Pria ceria melihat ponsel sambil mengepalkan tangan" loading="lazy" class="-mb-5 mt-auto h-40 w-auto shrink-0 self-end object-contain object-bottom md:h-52">
         </article>
-      <article class="flex min-h-[190px] justify-between gap-2 overflow-hidden rounded-2xl bg-white p-5 shadow-md">
-  <div class="flex min-w-0 flex-1 flex-col justify-between">
-    <h3 class="font-['Fredoka'] text-lg font-semibold leading-snug">Nikmati Akses Jaringan Prioritas &amp; Beragam Layanan Eksklusif</h3>
-    <a href="#myim3" class="mt-4 w-fit rounded-full bg-[#ed1c24] px-5 py-2.5 text-xs font-bold text-white hover:bg-[#c4141b] focus-visible:ring-2 focus-visible:ring-[#ed1c24] focus-visible:ring-offset-2">CARI TAHU</a>
-  </div>
-  <img src="images/platinum.png" alt="Wanita pengguna IM3 Platinum memegang ponsel" loading="lazy" class="-mb-5 mt-auto h-40 w-auto shrink-0 self-end object-contain object-bottom md:h-52">
-</article>
+        <article class="flex min-h-[190px] justify-between gap-2 overflow-hidden rounded-2xl bg-white p-5 shadow-md transition duration-300 ease-out hover:-translate-y-1 hover:shadow-lg">
+          <div class="flex min-w-0 flex-1 flex-col justify-between">
+            <h3 class="font-['Fredoka'] text-lg font-semibold leading-snug">Nikmati Akses Jaringan Prioritas &amp; Beragam Layanan Eksklusif</h3>
+            <a href="#myim3" class="mt-4 w-fit rounded-full bg-[#ed1c24] px-5 py-2.5 text-xs font-bold text-white transition duration-200 ease-out hover:bg-[#c4141b] active:scale-95 focus-visible:ring-2 focus-visible:ring-[#ed1c24] focus-visible:ring-offset-2">CARI TAHU</a>
+          </div>
+          <img src="images/platinum.png" alt="Wanita pengguna IM3 Platinum memegang ponsel" loading="lazy" class="-mb-5 mt-auto h-40 w-auto shrink-0 self-end object-contain object-bottom md:h-52">
+        </article>
       </div>
     </div>
   </section>
@@ -183,197 +219,150 @@
       <div>
         <h2 class="font-['Fredoka'] text-2xl font-semibold leading-snug md:text-[28px]">Cek pulsa, kuota dan langganan konten di aplikasi myIM3</h2>
         <p class="mt-2 font-['Fredoka'] text-lg font-semibold text-[#ed1c24]">#LebihUntung di myIM3</p>
-        <ul class="mt-4 flex flex-wrap items-center gap-2"><li><a href="#myim3" class="block focus-visible:ring-2 focus-visible:ring-[#ed1c24]"><img src="images/badge-googleplay.svg" alt="Dapatkan di Google Play" class="h-9 w-auto"></a></li><li><a href="#myim3" class="block focus-visible:ring-2 focus-visible:ring-[#ed1c24]"><img src="images/badge-appstore.svg" alt="Download di App Store" class="h-9 w-auto"></a></li></ul>
-        <a href="#myim3" class="mt-5 inline-block rounded-full bg-[#ed1c24] px-6 py-2.5 text-xs font-bold text-white hover:bg-[#c4141b] focus-visible:ring-2 focus-visible:ring-[#212529] focus-visible:ring-offset-2 focus-visible:ring-offset-[#ffd600]">DOWNLOAD SEKARANG</a>
+        <ul class="mt-4 flex flex-wrap items-center gap-2">
+          <li><a href="#myim3" class="block transition-transform duration-200 hover:scale-105 focus-visible:ring-2 focus-visible:ring-[#ed1c24]"><img src="images/badge-googleplay.svg" alt="Dapatkan di Google Play" class="h-9 w-auto"></a></li>
+          <li><a href="#myim3" class="block transition-transform duration-200 hover:scale-105 focus-visible:ring-2 focus-visible:ring-[#ed1c24]"><img src="images/badge-appstore.svg" alt="Download di App Store" class="h-9 w-auto"></a></li>
+        </ul>
+        <a href="#myim3" class="mt-5 inline-block rounded-full bg-[#ed1c24] px-6 py-2.5 text-xs font-bold text-white transition duration-200 ease-out hover:bg-[#c4141b] active:scale-95 focus-visible:ring-2 focus-visible:ring-[#212529] focus-visible:ring-offset-2 focus-visible:ring-offset-[#ffd600]">DOWNLOAD SEKARANG</a>
       </div>
-      <img src="images/myim3-app.png" alt="Tampilan aplikasi myIM3: saldo pulsa, kuota, poin, dan banner Freedom Internet" loading="lazy" class="mx-auto h-auto w-64 md:w-[420px]"></div>
+      <img src="images/myim3-app.png" alt="Tampilan aplikasi myIM3: saldo pulsa, kuota, poin, dan banner Freedom Internet" loading="lazy" class="mx-auto h-auto w-64 md:w-[420px]">
+    </div>
   </section>
 
   <!-- BANTUAN -->
   <section id="bantuan" class="mx-auto max-w-[1140px] px-4 py-12 md:py-16">
     <h2 class="text-center font-['Fredoka'] text-2xl font-semibold">Butuh bantuan segera?</h2>
-   <ul class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
- <li class="flex items-center gap-4"><span class="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-neutral-100"><img src="images/whatsapp.svg" alt="" width="24" height="24" class="h-6 w-6" aria-hidden="true"></span><div><p class="text-lg text-neutral-700">WhatsApp Resmi IM3 Care</p><a href="https://bit.ly/im3whatsappweb" target="_blank" rel="noopener" class="text-sm font-bold text-[#ed1c24] hover:underline focus-visible:ring-2 focus-visible:ring-[#ed1c24]">Chat sekarang &rsaquo;</a></div></li>
-  <li class="flex items-center gap-4"><span class="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-neutral-100 text-neutral-700" aria-hidden="true"><svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg></span><div><p class="text-lg text-neutral-700">IM3 Care</p><a href="https://care.im3.id/s/?language=in" target="_blank" rel="noopener" class="text-sm font-bold text-[#ed1c24] hover:underline focus-visible:ring-2 focus-visible:ring-[#ed1c24]">Kunjungi sekarang &rsaquo;</a></div></li>
-  <li class="flex items-center gap-4"><span class="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-neutral-100"><img src="images/x.svg" alt="" width="20" height="20" class="h-5 w-5" aria-hidden="true"></span><div><p class="text-lg text-neutral-700">Twitter Resmi Care</p><a href="https://x.com/indosatim3" target="_blank" rel="noopener" class="text-sm font-bold text-[#ed1c24] hover:underline focus-visible:ring-2 focus-visible:ring-[#ed1c24]">Hubungi sekarang &rsaquo;</a></div></li>
-  <li class="flex items-center gap-4"><span class="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-neutral-100 text-neutral-700" aria-hidden="true"><svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></span><div><p class="text-lg text-neutral-700">Email</p><a href="mailto:care@im3.id" class="text-sm font-bold text-[#ed1c24] hover:underline focus-visible:ring-2 focus-visible:ring-[#ed1c24]">care@im3.id &rsaquo;</a></div></li>
-</ul>
+    <ul class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+      <li class="flex items-center gap-4 rounded-xl p-3 transition duration-200 hover:bg-neutral-50"><span class="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-neutral-100"><img src="images/whatsapp.svg" alt="" width="24" height="24" class="h-6 w-6" aria-hidden="true"></span><div><p class="text-lg text-neutral-700">WhatsApp Resmi IM3 Care</p><a href="https://bit.ly/im3whatsappweb" target="_blank" rel="noopener noreferrer" class="text-sm font-bold text-[#ed1c24] hover:underline focus-visible:ring-2 focus-visible:ring-[#ed1c24]">Chat sekarang &rsaquo;</a></div></li>
+      <li class="flex items-center gap-4 rounded-xl p-3 transition duration-200 hover:bg-neutral-50"><span class="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-neutral-100 text-neutral-700" aria-hidden="true"><svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg></span><div><p class="text-lg text-neutral-700">IM3 Care</p><a href="https://care.im3.id/s/?language=in" target="_blank" rel="noopener noreferrer" class="text-sm font-bold text-[#ed1c24] hover:underline focus-visible:ring-2 focus-visible:ring-[#ed1c24]">Kunjungi sekarang &rsaquo;</a></div></li>
+      <li class="flex items-center gap-4 rounded-xl p-3 transition duration-200 hover:bg-neutral-50"><span class="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-neutral-100"><img src="images/x.svg" alt="" width="20" height="20" class="h-5 w-5" aria-hidden="true"></span><div><p class="text-lg text-neutral-700">Twitter Resmi Care</p><a href="https://x.com/indosatim3" target="_blank" rel="noopener noreferrer" class="text-sm font-bold text-[#ed1c24] hover:underline focus-visible:ring-2 focus-visible:ring-[#ed1c24]">Hubungi sekarang &rsaquo;</a></div></li>
+      <li class="flex items-center gap-4 rounded-xl p-3 transition duration-200 hover:bg-neutral-50"><span class="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-neutral-100 text-neutral-700" aria-hidden="true"><svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></span><div><p class="text-lg text-neutral-700">Email</p><a href="mailto:care@im3.id" class="text-sm font-bold text-[#ed1c24] hover:underline focus-visible:ring-2 focus-visible:ring-[#ed1c24]">care@im3.id &rsaquo;</a></div></li>
+    </ul>
   </section>
 </main>
 
 <footer class="bg-[#151515] text-neutral-400">
- <div class="mx-auto grid max-w-[1140px] items-center gap-6 px-4 py-10 md:grid-cols-2 md:py-8">
+  <div class="mx-auto grid max-w-[1140px] items-start gap-8 px-4 py-10 lg:grid-cols-[1fr_1.35fr] lg:py-10">
     <div>
       <p class="max-w-sm text-sm">Subscribe using your email address now and be the first to know about Indosat Ooredoo Hutchison updates!</p>
-      <form class="mt-3 flex max-w-sm items-center rounded-full bg-white p-1 pl-4" onsubmit="return false">
+      <form id="newsletter-form" class="mt-3 flex max-w-sm items-center rounded-full bg-white p-1 pl-4" novalidate>
         <label for="email" class="sr-only">Email</label>
         <input id="email" type="email" placeholder="Email Address" class="min-w-0 flex-1 bg-transparent text-sm text-neutral-800 outline-none placeholder:text-neutral-400">
-        <button type="submit" class="rounded-full bg-[#ed1c24] px-5 py-2 text-[11px] font-bold text-white hover:bg-[#c4141b] focus-visible:ring-2 focus-visible:ring-neutral-900">SUBSCRIBE</button>
+        <button type="submit" class="rounded-full bg-[#ed1c24] px-5 py-2 text-[11px] font-bold text-white transition duration-200 hover:bg-[#c4141b] active:scale-95 focus-visible:ring-2 focus-visible:ring-neutral-900">SUBSCRIBE</button>
       </form>
-      <div class="mt-5 flex items-center gap-3">
+      <p id="newsletter-msg" class="mt-2 min-h-[1rem] text-xs"></p>
+      <div class="mt-4 flex items-center gap-3">
         <img src="images/ikon-myim3.png" alt="Ikon aplikasi myIM3" width="56" height="56" class="h-14 w-14 shrink-0 rounded-xl">
-        <div><p class="text-sm text-neutral-400">Gunakan terus myIM3 pasti #LebihUntung</p><ul class="mt-2 flex flex-wrap items-center gap-1.5"><li><a href="#myim3" class="block focus-visible:ring-2 focus-visible:ring-white"><img src="images/badge-appstore.svg" alt="Download di App Store" class="h-6 w-auto"></a></li><li><a href="#myim3" class="block focus-visible:ring-2 focus-visible:ring-white"><img src="images/badge-googleplay.svg" alt="Dapatkan di Google Play" class="h-6 w-auto"></a></li><li><a href="#myim3" class="block focus-visible:ring-2 focus-visible:ring-white"><img src="images/badge-appgallery.svg" alt="Jelajahi di AppGallery" class="h-6 w-auto"></a></li></ul></div>
+        <div>
+          <p class="text-sm text-neutral-400">Gunakan terus myIM3 pasti #LebihUntung</p>
+          <ul class="mt-2 flex flex-wrap items-center gap-1.5">
+            <li><a href="#myim3" class="block focus-visible:ring-2 focus-visible:ring-white"><img src="images/badge-appstore.svg" alt="Download di App Store" class="h-6 w-auto"></a></li>
+            <li><a href="#myim3" class="block focus-visible:ring-2 focus-visible:ring-white"><img src="images/badge-googleplay.svg" alt="Dapatkan di Google Play" class="h-6 w-auto"></a></li>
+            <li><a href="#myim3" class="block focus-visible:ring-2 focus-visible:ring-white"><img src="images/badge-appgallery.svg" alt="Jelajahi di AppGallery" class="h-6 w-auto"></a></li>
+          </ul>
+        </div>
       </div>
     </div>
     <div class="grid gap-0 md:grid-cols-4 md:gap-6">
       <details class="group border-b border-neutral-700 py-4 md:border-0 md:py-0">
         <summary class="flex cursor-pointer list-none items-center justify-between font-['Fredoka'] text-base font-semibold text-white focus-visible:ring-2 focus-visible:ring-white md:pointer-events-none [&::-webkit-details-marker]:hidden">Personal <span class="md:hidden" aria-hidden="true">&rsaquo;</span></summary>
-        <ul class="mt-4 space-y-3 text-sm"><li><a href="#paket" class="hover:text-white focus-visible:ring-2 focus-visible:ring-white">Prabayar</a></li><li><a href="#paket" class="hover:text-white focus-visible:ring-2 focus-visible:ring-white">Pascabayar</a></li><li><a href="#layanan" class="hover:text-white focus-visible:ring-2 focus-visible:ring-white">Layanan Digital</a></li><li><a href="#paket" class="hover:text-white focus-visible:ring-2 focus-visible:ring-white">Promo</a></li></ul>
+        <ul class="mt-4 space-y-3 text-sm"><li><a href="#paket" class="transition-colors duration-200 hover:text-white focus-visible:ring-2 focus-visible:ring-white">Prabayar</a></li><li><a href="#paket" class="transition-colors duration-200 hover:text-white focus-visible:ring-2 focus-visible:ring-white">Pascabayar</a></li><li><a href="#layanan" class="transition-colors duration-200 hover:text-white focus-visible:ring-2 focus-visible:ring-white">Layanan Digital</a></li><li><a href="#paket" class="transition-colors duration-200 hover:text-white focus-visible:ring-2 focus-visible:ring-white">Promo</a></li></ul>
       </details>
       <details class="group border-b border-neutral-700 py-4 md:border-0 md:py-0">
         <summary class="flex cursor-pointer list-none items-center justify-between font-['Fredoka'] text-base font-semibold text-white focus-visible:ring-2 focus-visible:ring-white md:pointer-events-none [&::-webkit-details-marker]:hidden">Bisnis <span class="md:hidden" aria-hidden="true">&rsaquo;</span></summary>
-        <ul class="mt-4 space-y-3 text-sm"><li><a href="#layanan" class="hover:text-white focus-visible:ring-2 focus-visible:ring-white">Mengapa Kami</a></li><li><a href="#layanan" class="hover:text-white focus-visible:ring-2 focus-visible:ring-white">Produk</a></li><li><a href="#layanan" class="hover:text-white focus-visible:ring-2 focus-visible:ring-white">Internet of Things</a></li><li><a href="#bantuan" class="hover:text-white focus-visible:ring-2 focus-visible:ring-white">Dukungan</a></li><li><a href="#layanan" class="hover:text-white focus-visible:ring-2 focus-visible:ring-white">Update</a></li><li><a href="#layanan" class="hover:text-white focus-visible:ring-2 focus-visible:ring-white">Jadi Mitra</a></li></ul>
+        <ul class="mt-4 space-y-3 text-sm"><li><a href="#layanan" class="transition-colors duration-200 hover:text-white focus-visible:ring-2 focus-visible:ring-white">Mengapa Kami</a></li><li><a href="#layanan" class="transition-colors duration-200 hover:text-white focus-visible:ring-2 focus-visible:ring-white">Produk</a></li><li><a href="#layanan" class="transition-colors duration-200 hover:text-white focus-visible:ring-2 focus-visible:ring-white">Internet of Things</a></li><li><a href="#bantuan" class="transition-colors duration-200 hover:text-white focus-visible:ring-2 focus-visible:ring-white">Dukungan</a></li><li><a href="#layanan" class="transition-colors duration-200 hover:text-white focus-visible:ring-2 focus-visible:ring-white">Update</a></li><li><a href="#layanan" class="transition-colors duration-200 hover:text-white focus-visible:ring-2 focus-visible:ring-white">Jadi Mitra</a></li></ul>
       </details>
       <details class="group border-b border-neutral-700 py-4 md:border-0 md:py-0">
         <summary class="flex cursor-pointer list-none items-center justify-between font-['Fredoka'] text-base font-semibold text-white focus-visible:ring-2 focus-visible:ring-white md:pointer-events-none [&::-webkit-details-marker]:hidden">Perusahaan <span class="md:hidden" aria-hidden="true">&rsaquo;</span></summary>
-        <ul class="mt-4 space-y-3 text-sm"><li><a href="#layanan" class="hover:text-white focus-visible:ring-2 focus-visible:ring-white">Perusahaan Kami</a></li><li><a href="#layanan" class="hover:text-white focus-visible:ring-2 focus-visible:ring-white">Media</a></li><li><a href="#layanan" class="hover:text-white focus-visible:ring-2 focus-visible:ring-white">Hubungan Investor</a></li><li><a href="#layanan" class="hover:text-white focus-visible:ring-2 focus-visible:ring-white">CSR</a></li><li><a href="#layanan" class="hover:text-white focus-visible:ring-2 focus-visible:ring-white">Karir</a></li></ul>
+        <ul class="mt-4 space-y-3 text-sm"><li><a href="#layanan" class="transition-colors duration-200 hover:text-white focus-visible:ring-2 focus-visible:ring-white">Perusahaan Kami</a></li><li><a href="#layanan" class="transition-colors duration-200 hover:text-white focus-visible:ring-2 focus-visible:ring-white">Media</a></li><li><a href="#layanan" class="transition-colors duration-200 hover:text-white focus-visible:ring-2 focus-visible:ring-white">Hubungan Investor</a></li><li><a href="#layanan" class="transition-colors duration-200 hover:text-white focus-visible:ring-2 focus-visible:ring-white">CSR</a></li><li><a href="#layanan" class="transition-colors duration-200 hover:text-white focus-visible:ring-2 focus-visible:ring-white">Karir</a></li></ul>
       </details>
       <details class="group border-b border-neutral-700 py-4 md:border-0 md:py-0">
         <summary class="flex cursor-pointer list-none items-center justify-between font-['Fredoka'] text-base font-semibold text-white focus-visible:ring-2 focus-visible:ring-white md:pointer-events-none [&::-webkit-details-marker]:hidden">Care <span class="md:hidden" aria-hidden="true">&rsaquo;</span></summary>
-        <ul class="mt-4 space-y-3 text-sm"><li><a href="#bantuan" class="hover:text-white focus-visible:ring-2 focus-visible:ring-white">Kebijakan Privasi</a></li><li><a href="#bantuan" class="hover:text-white focus-visible:ring-2 focus-visible:ring-white">Syarat &amp; Ketentuan</a></li><li><a href="#bantuan" class="hover:text-white focus-visible:ring-2 focus-visible:ring-white">Lokasi Gerai &amp; Layanan IM3</a></li><li><a href="#layanan" class="hover:text-white focus-visible:ring-2 focus-visible:ring-white">Peta Cakupan Jaringan</a></li><li><a href="#paket" class="hover:text-white focus-visible:ring-2 focus-visible:ring-white">Registrasi Prabayar</a></li></ul>
+        <ul class="mt-4 space-y-3 text-sm"><li><a href="#bantuan" class="transition-colors duration-200 hover:text-white focus-visible:ring-2 focus-visible:ring-white">Kebijakan Privasi</a></li><li><a href="#bantuan" class="transition-colors duration-200 hover:text-white focus-visible:ring-2 focus-visible:ring-white">Syarat &amp; Ketentuan</a></li><li><a href="#bantuan" class="transition-colors duration-200 hover:text-white focus-visible:ring-2 focus-visible:ring-white">Lokasi Gerai &amp; Layanan IM3</a></li><li><a href="#layanan" class="transition-colors duration-200 hover:text-white focus-visible:ring-2 focus-visible:ring-white">Peta Cakupan Jaringan</a></li><li><a href="#paket" class="transition-colors duration-200 hover:text-white focus-visible:ring-2 focus-visible:ring-white">Registrasi Prabayar</a></li></ul>
       </details>
     </div>
   </div>
+
+  <div class="border-t border-neutral-800 bg-[#1a1a1a]">
+    <div class="mx-auto flex max-w-[1140px] flex-col gap-3 px-4 py-4 text-xs md:flex-row md:items-center md:justify-between">
+      <div class="flex flex-wrap items-center gap-x-4 gap-y-2">
+        <span class="font-['Fredoka'] font-semibold text-white">Pages:</span>
+        <a href="index.html" class="font-semibold text-[#ffd600] focus-visible:ring-2 focus-visible:ring-white">Home</a>
+        <a href="biodata.html" class="transition-colors duration-200 hover:text-white focus-visible:ring-2 focus-visible:ring-white">Biodata</a>
+        <a href="contact_us.html" class="transition-colors duration-200 hover:text-white focus-visible:ring-2 focus-visible:ring-white">Contact Us</a>
+        <a href="posts.html" class="transition-colors duration-200 hover:text-white focus-visible:ring-2 focus-visible:ring-white">Posts</a>
+        <a href="freepage.html" class="transition-colors duration-200 hover:text-white focus-visible:ring-2 focus-visible:ring-white">Free Page</a>
+      </div>
+      <div class="flex flex-wrap items-center gap-x-4 gap-y-2">
+        <span class="font-['Fredoka'] font-semibold text-white">Campus Links:</span>
+        <a href="https://fti.unai.edu/" target="_blank" rel="noopener noreferrer" class="transition-colors duration-200 hover:text-[#ffd600] focus-visible:ring-2 focus-visible:ring-white">FTI UNAI &#8599;</a>
+        <a href="https://unai.edu/" target="_blank" rel="noopener noreferrer" class="transition-colors duration-200 hover:text-[#ffd600] focus-visible:ring-2 focus-visible:ring-white">UNAI Website &#8599;</a>
+      </div>
+    </div>
+  </div>
+
   <div class="bg-[#222]">
     <div class="mx-auto flex max-w-[1140px] flex-col items-center gap-4 px-4 py-4 text-sm md:flex-row md:justify-between">
       <p class="text-center">Indosat Ooredoo Hutchison &copy; 2026 All Right Reserved</p>
-    <div class="flex items-center gap-2"><span>Follow us</span>
-  <a href="https://www.facebook.com/IndosatIM3" target="_blank" rel="noopener" aria-label="Facebook" class="flex h-8 w-8 items-center justify-center rounded-full bg-neutral-700 text-white hover:bg-[#ed1c24] focus-visible:ring-2 focus-visible:ring-white"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-9h3l.5-3.5h-3.5V7.3c0-1 .3-1.8 1.8-1.8H17V2.4c-.3 0-1.3-.1-2.4-.1-2.6 0-4.3 1.6-4.3 4.5v2.7H7.5V13h2.8v9h3.2z"/></svg></a>
-  <a href="https://instagram.com/indosatim3" target="_blank" rel="noopener" aria-label="Instagram" class="flex h-8 w-8 items-center justify-center rounded-full bg-neutral-700 hover:bg-[#ed1c24] focus-visible:ring-2 focus-visible:ring-white"><img src="images/instagram.svg" alt="" width="16" height="16" class="h-4 w-4 brightness-0 invert"></a>
-  <a href="https://x.com/indosatim3" target="_blank" rel="noopener" aria-label="X (Twitter)" class="flex h-8 w-8 items-center justify-center rounded-full bg-neutral-700 hover:bg-[#ed1c24] focus-visible:ring-2 focus-visible:ring-white"><img src="images/x.svg" alt="" width="16" height="16" class="h-4 w-4 brightness-0 invert"></a>
-  <a href="https://youtube.com/indosat" target="_blank" rel="noopener" aria-label="YouTube" class="flex h-8 w-8 items-center justify-center rounded-full bg-neutral-700 hover:bg-[#ed1c24] focus-visible:ring-2 focus-visible:ring-white"><img src="images/youtube.svg" alt="" width="16" height="16" class="h-4 w-4 brightness-0 invert"></a>
-  <a href="https://www.tiktok.com/@indosatim3" target="_blank" rel="noopener" aria-label="TikTok" class="flex h-8 w-8 items-center justify-center rounded-full bg-neutral-700 hover:bg-[#ed1c24] focus-visible:ring-2 focus-visible:ring-white"><img src="images/tiktok.svg" alt="" width="16" height="16" class="h-4 w-4 brightness-0 invert"></a>
-</div>
+      <div class="flex items-center gap-2">
+        <span>Follow us</span>
+        <a href="https://www.facebook.com/IndosatIM3" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="flex h-8 w-8 items-center justify-center rounded-full bg-neutral-700 text-white transition duration-200 hover:bg-[#ed1c24] focus-visible:ring-2 focus-visible:ring-white"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-9h3l.5-3.5h-3.5V7.3c0-1 .3-1.8 1.8-1.8H17V2.4c-.3 0-1.3-.1-2.4-.1-2.6 0-4.3 1.6-4.3 4.5v2.7H7.5V13h2.8v9h3.2z"/></svg></a>
+        <a href="https://instagram.com/indosatim3" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="flex h-8 w-8 items-center justify-center rounded-full bg-neutral-700 transition duration-200 hover:bg-[#ed1c24] focus-visible:ring-2 focus-visible:ring-white"><img src="images/instagram.svg" alt="" width="16" height="16" class="h-4 w-4 brightness-0 invert"></a>
+        <a href="https://x.com/indosatim3" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)" class="flex h-8 w-8 items-center justify-center rounded-full bg-neutral-700 transition duration-200 hover:bg-[#ed1c24] focus-visible:ring-2 focus-visible:ring-white"><img src="images/x.svg" alt="" width="16" height="16" class="h-4 w-4 brightness-0 invert"></a>
+        <a href="https://youtube.com/indosat" target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="flex h-8 w-8 items-center justify-center rounded-full bg-neutral-700 transition duration-200 hover:bg-[#ed1c24] focus-visible:ring-2 focus-visible:ring-white"><img src="images/youtube.svg" alt="" width="16" height="16" class="h-4 w-4 brightness-0 invert"></a>
+        <a href="https://www.tiktok.com/@indosatim3" target="_blank" rel="noopener noreferrer" aria-label="TikTok" class="flex h-8 w-8 items-center justify-center rounded-full bg-neutral-700 transition duration-200 hover:bg-[#ed1c24] focus-visible:ring-2 focus-visible:ring-white"><img src="images/tiktok.svg" alt="" width="16" height="16" class="h-4 w-4 brightness-0 invert"></a>
+      </div>
     </div>
   </div>
 </footer>
 
+<script src="js/app.js"></script>
 <script>
-const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
-const A = 'hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]';
-// Tujuan link mega menu: diarahkan ke section nyata di halaman ini
-const target = t =>
-  /5g/i.test(t) ? '#5g' :
-  /satspam/i.test(t) ? '#satspam' :
-  /myim3|kios|undang/i.test(t) ? '#myim3' :
-  /kenapa|digital/i.test(t) ? '#layanan' :
-  /bantuan|care/i.test(t) ? '#bantuan' : '#paket';
-const link = ([t, n]) => `<li><a href="${target(t)}" class="block py-1 text-sm ${A}">${t}${n ? ' <span class="ml-1 rounded bg-[#ed1c24] px-1 text-[9px] font-bold text-white">Baru</span>' : ''}</a></li>`;
-const card = ([t, d, b]) => `<div><p class="font-['Fredoka'] text-lg font-semibold">${t}</p><p class="mt-2 text-sm text-neutral-600">${d}</p><a href="${target(t)}" class="mt-3 inline-block text-sm font-bold text-[#ed1c24] hover:underline focus-visible:ring-2 focus-visible:ring-[#ed1c24]">${b}</a></div>`;
-const QA = ['Beli Kartu Perdana', 'Beli Paket Data', 'Isi Ulang Pulsa', 'Aktivasi Prabayar', 'Bayar Tagihan'];
-const qa = `<div class="rounded-xl bg-neutral-50 p-4"><p class="font-['Fredoka'] text-sm font-semibold">QUICK ACTION</p><ul class="mt-2">${QA.map(t => link([t])).join('')}</ul></div>`;
-const cat = (t, items) => `<div><p class="font-['Fredoka'] text-sm font-semibold text-[#ed1c24]">${t} &rsaquo;</p><ul class="mt-2">${items.map(link).join('')}</ul></div>`;
-const grid = (n, html) => `<div class="mx-auto grid max-w-[1140px] gap-6 px-4 py-6 md:py-8 lg:grid-cols-${n}">${html}</div>`;
-const MENUS = {
-  hot: grid(4, [
-    ["ISTIMEWA", "Kami memberikan sesuatu yang spesial untuk kamu semua yang ISTIMEWA!", "Selengkapnya"],
-    ["Indosat 5G", "Indosat 5G siap bikin pengalaman kamu jadi lebih stabil, biar kamu bisa fokus ke hal yang penting.", "Selengkapnya"],
-    ["Adobe Express", "Kami menghadirkan paket data IM3 dengan akses Adobe Express Premium selama 6 bulan.", "Lihat detail"],
-    ["eSIM", "eSIM adalah teknologi baru yang memungkinkan Anda mengakses jaringan Indosat Ooredoo Hutchison tanpa menggunakan kartu SIM fisik.", "Selengkapnya"]
-  ].map(card).join('')),
-  produk: grid(6,
-    cat('IM3', [['Kenapa IM3', 1], ['IM3 SATSPAM', 1], ['Indosat 5G', 1], ['eSIM'], ['IMPoin'], ['ISTIMEWA', 1]]) +
-    cat('PRABAYAR', [['Kartu Perdana'], ['Freedom Internet', 1], ['Freedom Combo'], ['Freedom Apps'], ['Freedom U'], ['VoLTE'], ['Hot Promo']]) +
-    cat('PASCABAYAR', [['Platinum', 1], ['Platinum Family', 1], ['Platinum SATU', 1], ['Platinum Club', 1]]) +
-    cat('ROAMING INTERNASIONAL', [['Umroh Dan Haji'], ['Bepergian ke luar negeri'], ['Berkunjung ke Indonesia'], ['Telepon dan SMS Internasional']]) +
-    cat('LAINNYA', [['Isi Pulsa'], ['Info Tariff'], ['Info UMB', 1]]) + qa),
-  myim3: grid(4, [
-    ["Kios myIM3", "Dapatkan penghasilan tambahan dengan berjualan pulsa dan paket data di Kios myIM3", "Lihat detail"],
-    ["Undang Teman & Dapatkan Bonus Kuota", "Undang temanmu untuk install myIM3 dengan kode referral kamu dan dapatkan kuota hingga 3,75GB", "Lihat detail"]
-  ].map(card).join('') + qa),
-  shop: grid(4, [
-    ["Pesan Kartu Perdana Online", "Pesan kartu perdana ga perlu ribet, langsung dikirim ke rumah kamu", "Lihat detail"],
-    ["Belanja di e-Commerce", "Cek official store kami di e-commerce favorit kamu", "Lihat detail"],
-    ["Upgrade ke eSIM Sekarang!", "Maksimalkan Dual Sim Card tanpa kartu fisik", "Upgrade Sekarang"],
-    ["Pesan Kartu Perdana Umrah dan Haji", "Pesan kartu perdana untuk perjalanan umrah dan haji ga perlu ribet, langsung dikirim ke rumahmu. Dapatkan juga nomor cantik!", "Lihat detail"]
-  ].map(card).join(''))
-};
+// Carousel for index.html
+(() => {
+  const slides = [...document.querySelectorAll('[data-slide]')];
+  const dots = document.querySelector('#dots');
+  const hero = document.querySelector('[aria-roledescription=carousel]');
+  if (!slides.length || !dots || !hero) return;
 
-// Mega menu: panel dibuat dari data, dibuka lewat klik/hover (desktop), ditutup dengan Esc atau klik di luar
-const items = $$('[data-menu]');
-items.forEach(li => {
-  const p = document.createElement('div');
-  p.id = 'panel-' + li.dataset.menu;
-  p.hidden = true;
-  p.className = 'border-t border-neutral-200 bg-white md:absolute md:left-0 md:right-0 md:top-full md:shadow-lg';
-  p.innerHTML = MENUS[li.dataset.menu];
-  li.append(p);
-  $('button', li).setAttribute('aria-controls', p.id);
-});
-const closeMenus = () => items.forEach(li => { $(':scope > div', li).hidden = true; $('button', li).setAttribute('aria-expanded', 'false'); });
-const openMenu = li => { closeMenus(); $(':scope > div', li).hidden = false; $('button', li).setAttribute('aria-expanded', 'true'); };
-items.forEach(li => {
-  // Desktop: hover sudah membuka panel, jadi klik tidak boleh menutupnya lagi
-  $('button', li).addEventListener('click', () =>
-    innerWidth >= 768 ? openMenu(li) : ($(':scope > div', li).hidden ? openMenu(li) : closeMenus()));
-  li.addEventListener('mouseenter', () => innerWidth >= 768 && openMenu(li));
-  li.addEventListener('mouseleave', () => innerWidth >= 768 && closeMenus());
-});
-document.addEventListener('keydown', e => { if (e.key === 'Escape') { closeMenus(); $('#search').classList.add('hidden'); } });
-document.addEventListener('click', e => { if (!e.target.closest('header')) closeMenus(); });
-
-// Hamburger (mobile)
-const mb = $('#menu-btn'), menu = $('#menu');
-mb.addEventListener('click', () => {
-  const open = menu.classList.toggle('hidden') === false;
-  mb.setAttribute('aria-expanded', String(open));
-  mb.setAttribute('aria-label', open ? 'Tutup menu' : 'Buka menu');
-});
-// Setelah link di menu diklik, tutup menu (mobile) dan panel
-menu.addEventListener('click', e => {
-  if (!e.target.closest('a')) return;
-  closeMenus();
-  if (innerWidth < 768) {
-    menu.classList.add('hidden');
-    mb.setAttribute('aria-expanded', 'false');
-    mb.setAttribute('aria-label', 'Buka menu');
-  }
-});
-
-// Pencarian
-const closeSearch = () => $('#search').classList.add('hidden');
-$('#search-btn').addEventListener('click', () => { $('#search').classList.remove('hidden'); $('#q').focus(); });
-$('#search-close').addEventListener('click', closeSearch);
-$$('.search-chips a').forEach(a => a.addEventListener('click', closeSearch));
-
-// Carousel
-const slides = $$('[data-slide]'), dots = $('#dots');
-let cur = 0, timer;
-slides.forEach((_, k) => {
-  const d = document.createElement('button');
-  d.type = 'button'; d.setAttribute('aria-label', 'Slide ' + (k + 1));
-  d.className = 'h-2 w-2 rounded-full bg-white/50 focus-visible:ring-2 focus-visible:ring-white';
-  d.onclick = () => { go(k); play(); };
-  dots.append(d);
-});
-function go(n) {
-  cur = (n + slides.length) % slides.length;
-  slides.forEach((s, k) => {
-    s.classList.toggle('opacity-0', k !== cur);
-    s.classList.toggle('pointer-events-none', k !== cur);
-    s.setAttribute('aria-hidden', String(k !== cur));
-    $$('a', s).forEach(a => a.tabIndex = k === cur ? 0 : -1);
-    dots.children[k].classList.toggle('bg-[#ed1c24]', k === cur);
-    dots.children[k].classList.toggle('bg-white/50', k !== cur);
-    dots.children[k].toggleAttribute('aria-current', k === cur);
+  let cur = 0;
+  let timer;
+  slides.forEach((_, k) => {
+    const d = document.createElement('button');
+    d.type = 'button';
+    d.setAttribute('aria-label', 'Slide ' + (k + 1));
+    d.className = 'h-2.5 w-2.5 rounded-full bg-white/50 transition duration-200 focus-visible:ring-2 focus-visible:ring-white';
+    d.onclick = () => { go(k); play(); };
+    dots.append(d);
   });
-}
-const play = () => { clearInterval(timer); timer = setInterval(() => go(cur + 1), 5000); };
-$('#prev').onclick = () => { go(cur - 1); play(); };
-$('#next').onclick = () => { go(cur + 1); play(); };
-const hero = $('[aria-roledescription=carousel]');
-hero.addEventListener('mouseenter', () => clearInterval(timer));
-hero.addEventListener('mouseleave', play);
-// Berhenti otomatis saat fokus keyboard ada di dalam carousel
-hero.addEventListener('focusin', () => clearInterval(timer));
-hero.addEventListener('focusout', play);
-go(0); play();
 
-// Footer: akordeon di mobile, selalu terbuka di desktop
-// (matchMedia, bukan resize, supaya akordeon tidak menutup sendiri saat scroll di HP)
-const mq = matchMedia('(min-width: 768px)');
-const syncFooter = () => $$('footer details').forEach(d => d.open = mq.matches);
-mq.addEventListener('change', syncFooter); syncFooter();
+  function go(n) {
+    cur = (n + slides.length) % slides.length;
+    slides.forEach((s, k) => {
+      s.classList.toggle('opacity-0', k !== cur);
+      s.classList.toggle('pointer-events-none', k !== cur);
+      s.setAttribute('aria-hidden', String(k !== cur));
+      s.querySelectorAll('a').forEach((a) => { a.tabIndex = k === cur ? 0 : -1; });
+      dots.children[k].classList.toggle('bg-[#ed1c24]', k === cur);
+      dots.children[k].classList.toggle('bg-white/50', k !== cur);
+      dots.children[k].toggleAttribute('aria-current', k === cur);
+    });
+  }
+
+  const play = () => {
+    clearInterval(timer);
+    timer = setInterval(() => go(cur + 1), 5000);
+  };
+
+  document.querySelector('#prev').onclick = () => { go(cur - 1); play(); };
+  document.querySelector('#next').onclick = () => { go(cur + 1); play(); };
+  hero.addEventListener('mouseenter', () => clearInterval(timer));
+  hero.addEventListener('mouseleave', play);
+  hero.addEventListener('focusin', () => clearInterval(timer));
+  hero.addEventListener('focusout', play);
+  go(0);
+  play();
+})();
 </script>
 </body>
 </html>

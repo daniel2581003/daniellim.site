@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Us - Student Registration Form | IM3 Final Project</title>
+  <meta name="description" content="Demonstration student registration form with JavaScript validation and Tailwind focus interactivity.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Noto+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body id="top" data-page="contact" class="overflow-x-hidden bg-white font-['Noto_Sans'] text-[#212529] antialiased">
+<a href="#konten" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-[60] focus:bg-white focus:px-4 focus:py-2 focus:text-[#ed1c24]">Skip to main content</a>
+
+<header class="sticky top-0 z-40 border-b border-neutral-200 bg-white shadow-xs">
+  <div class="border-b border-neutral-100 bg-neutral-50/80">
+    <div class="mx-auto flex max-w-[1140px] flex-wrap items-center justify-between gap-2 px-4 py-1.5 text-xs text-neutral-600">
+      <ul class="flex flex-wrap items-center gap-3 sm:gap-5">
+        <li class="hidden md:block"><a href="index.html#layanan" class="transition-colors duration-200 hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">Bisnis</a></li>
+        <li class="hidden md:block"><a href="index.html#layanan" class="transition-colors duration-200 hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">Perusahaan</a></li>
+        <li><a href="https://fti.unai.edu/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 font-semibold text-neutral-800 transition-colors duration-200 hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">FTI UNAI <span aria-hidden="true" class="text-[10px]">&#8599;</span></a></li>
+        <li><a href="https://unai.edu/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 font-semibold text-neutral-800 transition-colors duration-200 hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">UNAI Website <span aria-hidden="true" class="text-[10px]">&#8599;</span></a></li>
+      </ul>
+      <ul class="flex items-center gap-4 sm:gap-5">
+        <li class="hidden lg:block"><a href="index.html#paket" class="transition-colors duration-200 hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">Gerai Online</a></li>
+        <li class="hidden lg:block"><a href="index.html#bantuan" class="transition-colors duration-200 hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">Bantuan</a></li>
+        <li class="hidden lg:block"><a href="index.html#layanan" class="transition-colors duration-200 hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">Blog</a></li>
+        <li class="hidden lg:block"><a href="index.html#bantuan" class="transition-colors duration-200 hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">Lokasi Gerai</a></li>
+        <li class="flex items-center gap-2"><a href="#top" class="transition-colors duration-200 hover:text-[#ed1c24]">ID</a><span class="h-3 border-l border-neutral-300"></span><a href="#top" class="font-semibold text-[#ed1c24]" aria-current="true">EN</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="mx-auto flex max-w-[1140px] items-center justify-between gap-3 px-4 py-3 lg:py-3.5">
+    <button id="menu-btn" type="button" aria-controls="menu" aria-expanded="false" aria-label="Open menu" class="rounded-lg p-2 transition-colors duration-200 hover:bg-neutral-100 focus-visible:ring-2 focus-visible:ring-[#ed1c24] lg:hidden">
+      <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <a href="index.html" class="shrink-0 focus-visible:ring-2 focus-visible:ring-[#ed1c24]"><img src="images/logo-im3.png" alt="Logo IM3, Simpel. Jujur. Transparan" width="700" height="390" class="h-9 w-auto md:h-10"></a>
+
+    <nav id="menu" aria-label="Main navigation" class="absolute left-0 top-full hidden max-h-[80vh] w-full overflow-y-auto border-t border-neutral-200 bg-white shadow-lg lg:static lg:flex lg:max-h-none lg:w-auto lg:flex-1 lg:overflow-visible lg:border-0 lg:pl-6 lg:shadow-none">
+      <ul class="flex flex-col lg:flex-row lg:items-center lg:gap-5">
+        <li class="border-b border-neutral-100 bg-neutral-50/70 px-4 py-2.5 md:hidden">
+          <p class="mb-2 text-[11px] font-bold uppercase tracking-wider text-neutral-500">Project Pages</p>
+          <div class="grid grid-cols-2 gap-2">
+            <a href="index.html" class="rounded-lg border border-neutral-200 bg-white px-3 py-2 text-center font-['Fredoka'] text-xs font-semibold text-neutral-700 hover:border-[#ed1c24] hover:text-[#ed1c24]">Home</a>
+            <a href="biodata.html" class="rounded-lg border border-neutral-200 bg-white px-3 py-2 text-center font-['Fredoka'] text-xs font-semibold text-neutral-700 hover:border-[#ed1c24] hover:text-[#ed1c24]">Biodata</a>
+            <a href="contact_us.html" aria-current="page" class="rounded-lg bg-[#ed1c24] px-3 py-2 text-center font-['Fredoka'] text-xs font-semibold text-white">Contact Us</a>
+            <a href="posts.html" class="rounded-lg border border-neutral-200 bg-white px-3 py-2 text-center font-['Fredoka'] text-xs font-semibold text-neutral-700 hover:border-[#ed1c24] hover:text-[#ed1c24]">Posts</a>
+            <a href="freepage.html" class="col-span-2 rounded-lg border border-neutral-200 bg-white px-3 py-2 text-center font-['Fredoka'] text-xs font-semibold text-neutral-700 hover:border-[#ed1c24] hover:text-[#ed1c24]">Free Page</a>
+          </div>
+        </li>
+        <li data-menu="hot"><button type="button" aria-expanded="false" class="flex w-full items-center justify-between gap-1 px-4 py-3 font-['Fredoka'] text-[13px] font-semibold transition-colors duration-200 hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24] lg:px-0">What's Hot 🔥 <span aria-hidden="true">&#9662;</span></button></li>
+        <li data-menu="produk"><button type="button" aria-expanded="false" class="flex w-full items-center justify-between gap-1 px-4 py-3 font-['Fredoka'] text-[13px] font-semibold transition-colors duration-200 hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24] lg:px-0">Produk &amp; Paket <span aria-hidden="true">&#9662;</span></button></li>
+        <li><a href="index.html#layanan" class="block px-4 py-3 font-['Fredoka'] text-[13px] font-semibold transition-colors duration-200 hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24] lg:px-0">Digital Lifestyle</a></li>
+        <li><a href="index.html#paket" class="block px-4 py-3 font-['Fredoka'] text-[13px] font-semibold transition-colors duration-200 hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24] lg:px-0">Promo</a></li>
+        <li data-menu="myim3"><button type="button" aria-expanded="false" class="flex w-full items-center justify-between gap-1 px-4 py-3 font-['Fredoka'] text-[13px] font-semibold transition-colors duration-200 hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24] lg:px-0">myIM3 <span aria-hidden="true">&#9662;</span></button></li>
+        <li data-menu="shop"><button type="button" aria-expanded="false" class="flex w-full items-center justify-between gap-1 px-4 py-3 font-['Fredoka'] text-[13px] font-semibold transition-colors duration-200 hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24] lg:px-0">Shop <span aria-hidden="true">&#9662;</span></button></li>
+        <li class="flex gap-2 px-4 py-4 lg:hidden"><a href="index.html#myim3" class="flex-1 rounded-full bg-[#ed1c24] py-2.5 text-center text-xs font-bold text-white transition duration-200 active:scale-95">MASUK</a><a href="index.html#myim3" class="flex-1 rounded-full border border-[#ed1c24] py-2.5 text-center text-xs font-bold text-[#ed1c24] transition duration-200 active:scale-95">DAFTAR</a></li>
+      </ul>
+    </nav>
+
+    <div class="flex items-center gap-2">
+      <a href="index.html#myim3" class="hidden rounded-full bg-[#ed1c24] px-7 py-2.5 text-xs font-bold text-white transition duration-200 ease-out hover:bg-[#c4141b] active:scale-95 focus-visible:ring-2 focus-visible:ring-[#ed1c24] focus-visible:ring-offset-2 lg:inline-block">MASUK</a>
+      <a href="index.html#myim3" class="hidden rounded-full border border-[#ed1c24] px-7 py-2.5 text-xs font-bold text-[#ed1c24] transition duration-200 ease-out hover:bg-red-50 active:scale-95 focus-visible:ring-2 focus-visible:ring-[#ed1c24] focus-visible:ring-offset-2 lg:inline-block">DAFTAR</a>
+      <a href="index.html#myim3" aria-label="My account" class="rounded-full p-2 transition-colors duration-200 hover:bg-neutral-100 focus-visible:ring-2 focus-visible:ring-[#ed1c24] lg:hidden"><svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></a>
+      <button id="search-btn" type="button" aria-label="Open search" class="flex h-10 w-10 items-center justify-center rounded-full bg-neutral-100 transition duration-200 ease-out hover:bg-neutral-200 active:scale-95 focus-visible:ring-2 focus-visible:ring-[#ed1c24]"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
+    </div>
+  </div>
+
+  <nav aria-label="Project pages navigation" class="hidden border-t border-neutral-100 bg-[#ffd600]/20 md:block">
+    <div class="mx-auto flex max-w-[1140px] items-center justify-between px-4 py-2">
+      <span class="text-[11px] font-bold uppercase tracking-wider text-neutral-500">Project Navigation</span>
+      <ul class="flex items-center gap-2">
+        <li><a href="index.html" class="rounded-full px-4 py-1 font-['Fredoka'] text-xs font-semibold text-neutral-700 transition duration-200 hover:bg-white hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">Home</a></li>
+        <li><a href="biodata.html" class="rounded-full px-4 py-1 font-['Fredoka'] text-xs font-semibold text-neutral-700 transition duration-200 hover:bg-white hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">Biodata</a></li>
+        <li><a href="contact_us.html" aria-current="page" class="rounded-full bg-[#ed1c24] px-4 py-1 font-['Fredoka'] text-xs font-semibold text-white shadow-xs transition duration-200">Contact Us</a></li>
+        <li><a href="posts.html" class="rounded-full px-4 py-1 font-['Fredoka'] text-xs font-semibold text-neutral-700 transition duration-200 hover:bg-white hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">Posts</a></li>
+        <li><a href="freepage.html" class="rounded-full px-4 py-1 font-['Fredoka'] text-xs font-semibold text-neutral-700 transition duration-200 hover:bg-white hover:text-[#ed1c24] focus-visible:ring-2 focus-visible:ring-[#ed1c24]">Free Page</a></li>
+      </ul>
+    </div>
+  </nav>
+</header>
+
+<div id="search" role="dialog" aria-modal="true" aria-label="Search" class="fixed inset-0 z-50 hidden overflow-y-auto bg-white">
+  <div class="mx-auto max-w-3xl px-4 py-10">
+    <button id="search-close" type="button" aria-label="Close search" class="ml-auto block rounded-full bg-neutral-100 px-4 py-2 text-lg transition duration-200 hover:bg-neutral-200 focus-visible:ring-2 focus-visible:ring-[#ed1c24]">&times;</button>
+    <label for="q" class="sr-only">Keywords</label>
+    <input id="q" type="search" placeholder="Type your keywords and press enter to search" class="mt-6 w-full border-b-2 border-[#ed1c24] py-3 font-['Fredoka'] text-xl outline-none placeholder:text-neutral-400 focus-visible:border-b-4">
+    <p id="populer" class="mt-10 text-xs font-bold tracking-wide text-neutral-500">POPULAR SEARCHES</p>
+    <ul class="search-chips mt-4 flex flex-wrap gap-3" aria-labelledby="populer">
+      <li><a href="index.html#paket" class="block rounded-full border border-neutral-300 px-4 py-1.5 text-sm transition duration-200 hover:border-[#ed1c24] hover:text-[#ed1c24]">paket internet</a></li>
+      <li><a href="index.html#5g" class="block rounded-full border border-neutral-300 px-4 py-1.5 text-sm transition duration-200 hover:border-[#ed1c24] hover:text-[#ed1c24]">indosat 5G</a></li>
+      <li><a href="index.html#satspam" class="block rounded-full border border-neutral-300 px-4 py-1.5 text-sm transition duration-200 hover:border-[#ed1c24] hover:text-[#ed1c24]">SATSPAM</a></li>
+      <li><a href="index.html#myim3" class="block rounded-full border border-neutral-300 px-4 py-1.5 text-sm transition duration-200 hover:border-[#ed1c24] hover:text-[#ed1c24]">myIM3</a></li>
+    </ul>
+  </div>
+</div>
+
+<main id="konten">
+  <section class="bg-[#ffd600] py-10 md:py-14">
+    <div class="mx-auto max-w-[1140px] px-4">
+      <span class="inline-block rounded-full bg-[#ed1c24] px-3.5 py-1 text-xs font-bold uppercase tracking-wide text-white">Contact &amp; Registration</span>
+      <h1 class="mt-3 font-['Fredoka'] text-3xl font-semibold text-[#212529] md:text-4xl">Student Registration Form</h1>
+      <p class="mt-2 max-w-2xl text-sm leading-relaxed text-neutral-800 md:text-base">Complete the registration fields below. Client-side JavaScript validates every input before displaying a demonstration confirmation.</p>
+    </div>
+  </section>
+
+  <section class="mx-auto max-w-[1140px] px-4 py-10 md:py-14">
+    <div class="grid gap-8 lg:grid-cols-[1fr_340px]">
+      <!-- Registration Form Card -->
+      <div class="rounded-3xl border border-neutral-200 bg-white p-6 shadow-md md:p-8">
+        <div class="mb-6 rounded-2xl border border-amber-200 bg-amber-50 p-4 text-xs leading-relaxed text-amber-900 md:text-sm">
+          <strong class="font-bold">Demonstration Form Notice:</strong> Use fictional sample data when testing. This is a front-end exercise; no personal data is collected, transmitted, or stored.
+        </div>
+
+        <!-- Feedback Banners -->
+        <div id="form-error-summary" role="alert" class="mb-6 hidden rounded-2xl border border-red-200 bg-red-50 p-4 text-sm text-red-800">
+          <p class="font-['Fredoka'] font-semibold">Please correct the highlighted fields:</p>
+          <ul id="error-list" class="mt-2 list-disc space-y-1 pl-5 text-xs md:text-sm"></ul>
+        </div>
+
+        <div id="form-success" role="status" class="mb-6 hidden rounded-2xl border border-emerald-200 bg-emerald-50 p-4 text-sm text-emerald-900">
+          <p class="font-['Fredoka'] text-base font-semibold">Validation successful&mdash;this is a demonstration form.</p>
+          <p class="mt-1 text-xs md:text-sm">All sample fields passed validation and the form has been cleared. No data was transmitted or stored.</p>
+        </div>
+
+        <form id="registration-form" class="space-y-5" novalidate>
+          <div class="grid gap-5 sm:grid-cols-2">
+            <div>
+              <label for="fullName" class="mb-1.5 block text-sm font-semibold text-neutral-800">Full Name <span class="text-[#ed1c24]">*</span></label>
+              <input id="fullName" name="fullName" type="text" placeholder="e.g., Alex Morgan" class="w-full rounded-xl border border-neutral-300 bg-white px-4 py-3 text-sm transition duration-200 focus:border-[#ed1c24] focus:bg-red-50/30 focus:outline-none focus:ring-4 focus:ring-[#ed1c24]/15">
+              <p id="err-fullName" class="mt-1 hidden text-xs font-semibold text-[#ed1c24]"></p>
+            </div>
+
+            <div>
+              <label for="nim" class="mb-1.5 block text-sm font-semibold text-neutral-800">Student ID (NIM) <span class="text-[#ed1c24]">*</span></label>
+              <input id="nim" name="nim" type="text" placeholder="e.g., 2581099" class="w-full rounded-xl border border-neutral-300 bg-white px-4 py-3 text-sm transition duration-200 focus:border-[#ed1c24] focus:bg-red-50/30 focus:outline-none focus:ring-4 focus:ring-[#ed1c24]/15">
+              <p id="err-nim" class="mt-1 hidden text-xs font-semibold text-[#ed1c24]"></p>
+            </div>
+          </div>
+
+          <div class="grid gap-5 sm:grid-cols-2">
+            <div>
+              <label for="emailAddress" class="mb-1.5 block text-sm font-semibold text-neutral-800">Email Address <span class="text-[#ed1c24]">*</span></label>
+              <input id="emailAddress" name="emailAddress" type="email" placeholder="e.g., sample.student@example.edu" class="w-full rounded-xl border border-neutral-300 bg-white px-4 py-3 text-sm transition duration-200 focus:border-[#ed1c24] focus:bg-red-50/30 focus:outline-none focus:ring-4 focus:ring-[#ed1c24]/15">
+              <p id="err-emailAddress" class="mt-1 hidden text-xs font-semibold text-[#ed1c24]"></p>
+            </div>
+
+            <div>
+              <label for="faculty" class="mb-1.5 block text-sm font-semibold text-neutral-800">Faculty / Major <span class="text-[#ed1c24]">*</span></label>
+              <select id="faculty" name="faculty" class="w-full rounded-xl border border-neutral-300 bg-white px-4 py-3 text-sm transition duration-200 focus:border-[#ed1c24] focus:bg-red-50/30 focus:outline-none focus:ring-4 focus:ring-[#ed1c24]/15">
+                <option value="">-- Select Faculty / Major --</option>
+                <option value="FTI - Informatics Engineering">FTI &ndash; Informatics Engineering</option>
+                <option value="FTI - Information Systems">FTI &ndash; Information Systems</option>
+                <option value="Faculty of Economics - Accounting">Faculty of Economics &ndash; Accounting</option>
+                <option value="Faculty of Economics - Management">Faculty of Economics &ndash; Management</option>
+                <option value="Faculty of Nursing">Faculty of Nursing</option>
+                <option value="Faculty of Education">Faculty of Education</option>
+              </select>
+              <p id="err-faculty" class="mt-1 hidden text-xs font-semibold text-[#ed1c24]"></p>
+            </div>
+          </div>
+
+          <div class="grid gap-5 sm:grid-cols-2">
+            <div>
+              <label for="dob" class="mb-1.5 block text-sm font-semibold text-neutral-800">Date of Birth <span class="text-[#ed1c24]">*</span></label>
+              <input id="dob" name="dob" type="date" class="w-full rounded-xl border border-neutral-300 bg-white px-4 py-3 text-sm transition duration-200 focus:border-[#ed1c24] focus:bg-red-50/30 focus:outline-none focus:ring-4 focus:ring-[#ed1c24]/15">
+              <p id="err-dob" class="mt-1 hidden text-xs font-semibold text-[#ed1c24]"></p>
+            </div>
+
+            <div>
+              <span class="mb-1.5 block text-sm font-semibold text-neutral-800">Gender <span class="text-[#ed1c24]">*</span></span>
+              <div id="gender-group" class="grid grid-cols-2 gap-3">
+                <label class="flex cursor-pointer items-center gap-2.5 rounded-xl border border-neutral-300 px-4 py-3 text-sm font-medium transition duration-200 hover:border-[#ed1c24] has-[:checked]:border-[#ed1c24] has-[:checked]:bg-red-50">
+                  <input type="radio" name="gender" value="Male" class="h-4 w-4 accent-[#ed1c24] focus:ring-2 focus:ring-[#ed1c24]">
+                  <span>Male</span>
+                </label>
+                <label class="flex cursor-pointer items-center gap-2.5 rounded-xl border border-neutral-300 px-4 py-3 text-sm font-medium transition duration-200 hover:border-[#ed1c24] has-[:checked]:border-[#ed1c24] has-[:checked]:bg-red-50">
+                  <input type="radio" name="gender" value="Female" class="h-4 w-4 accent-[#ed1c24] focus:ring-2 focus:ring-[#ed1c24]">
+                  <span>Female</span>
+                </label>
+              </div>
+              <p id="err-gender" class="mt-1 hidden text-xs font-semibold text-[#ed1c24]"></p>
+            </div>
+          </div>
+
+          <div>
+            <label for="phone" class="mb-1.5 block text-sm font-semibold text-neutral-800">Phone Number <span class="text-[#ed1c24]">*</span></label>
+            <input id="phone" name="phone" type="text" inputmode="numeric" placeholder="Numeric only, min. 10 digits (e.g., 081234567890)" class="w-full rounded-xl border border-neutral-300 bg-white px-4 py-3 text-sm transition duration-200 focus:border-[#ed1c24] focus:bg-red-50/30 focus:outline-none focus:ring-4 focus:ring-[#ed1c24]/15">
+            <p id="err-phone" class="mt-1 hidden text-xs font-semibold text-[#ed1c24]"></p>
+          </div>
+
+          <div>
+            <label for="address" class="mb-1.5 block text-sm font-semibold text-neutral-800">Address <span class="text-[#ed1c24]">*</span></label>
+            <textarea id="address" name="address" rows="3" placeholder="e.g., Jl. Contoh Raya No. 123, Bandung Barat" class="w-full rounded-xl border border-neutral-300 bg-white px-4 py-3 text-sm transition duration-200 focus:border-[#ed1c24] focus:bg-red-50/30 focus:outline-none focus:ring-4 focus:ring-[#ed1c24]/15"></textarea>
+            <p id="err-address" class="mt-1 hidden text-xs font-semibold text-[#ed1c24]"></p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-3 pt-2">
+            <button type="submit" class="w-full rounded-full bg-[#ed1c24] px-8 py-3.5 text-xs font-bold uppercase tracking-wide text-white transition duration-200 ease-out hover:bg-[#c4141b] active:scale-95 focus-visible:ring-2 focus-visible:ring-[#ed1c24] focus-visible:ring-offset-2 sm:w-auto">Submit Registration</button>
+            <button type="reset" id="reset-btn" class="w-full rounded-full border border-neutral-300 px-6 py-3.5 text-xs font-bold uppercase tracking-wide text-neutral-700 transition duration-200 hover:border-neutral-400 hover:bg-neutral-50 active:scale-95 sm:w-auto">Clear Form</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Sidebar Info -->
+      <aside class="space-y-6">
+        <div class="rounded-3xl bg-[#f8f8f8] p-6">
+          <h2 class="font-['Fredoka'] text-xl font-semibold">Validation Rules</h2>
+          <ul class="mt-4 space-y-3 text-sm text-neutral-700">
+            <li class="flex items-start gap-2.5"><span class="mt-0.5 inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#ed1c24] text-xs font-bold text-white">1</span><span>All eight form fields must be filled in before submitting.</span></li>
+            <li class="flex items-start gap-2.5"><span class="mt-0.5 inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#ed1c24] text-xs font-bold text-white">2</span><span>Email address must follow a valid format (e.g., <code class="rounded bg-white px-1 py-0.5 text-xs">name@domain.com</code>).</span></li>
+            <li class="flex items-start gap-2.5"><span class="mt-0.5 inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#ed1c24] text-xs font-bold text-white">3</span><span>Phone number accepts digits only (0&ndash;9) with at least 10 digits.</span></li>
+          </ul>
+        </div>
+
+        <div class="rounded-3xl bg-[#ffd600] p-6">
+          <h2 class="font-['Fredoka'] text-xl font-semibold text-[#212529]">Need IM3 Assistance?</h2>
+          <p class="mt-2 text-sm text-neutral-800">Looking for official IM3 customer support channels instead of the student demo form?</p>
+          <a href="index.html#bantuan" class="mt-4 inline-block rounded-full bg-[#ed1c24] px-5 py-2.5 text-xs font-bold text-white transition duration-200 hover:bg-[#c4141b] active:scale-95">GO TO IM3 CARE &rsaquo;</a>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="bg-[#151515] text-neutral-400">
+  <div class="mx-auto grid max-w-[1140px] items-start gap-8 px-4 py-10 lg:grid-cols-[1fr_1.35fr] lg:py-10">
+    <div>
+      <p class="max-w-sm text-sm">Subscribe using your email address now and be the first to know about Indosat Ooredoo Hutchison updates!</p>
+      <form id="newsletter-form" class="mt-3 flex max-w-sm items-center rounded-full bg-white p-1 pl-4" novalidate>
+        <label for="email" class="sr-only">Email</label>
+        <input id="email" type="email" placeholder="Email Address" class="min-w-0 flex-1 bg-transparent text-sm text-neutral-800 outline-none placeholder:text-neutral-400">
+        <button type="submit" class="rounded-full bg-[#ed1c24] px-5 py-2 text-[11px] font-bold text-white transition duration-200 hover:bg-[#c4141b] active:scale-95 focus-visible:ring-2 focus-visible:ring-neutral-900">SUBSCRIBE</button>
+      </form>
+      <p id="newsletter-msg" class="mt-2 min-h-[1rem] text-xs"></p>
+      <div class="mt-4 flex items-center gap-3">
+        <img src="images/ikon-myim3.png" alt="Ikon aplikasi myIM3" width="56" height="56" class="h-14 w-14 shrink-0 rounded-xl">
+        <div>
+          <p class="text-sm text-neutral-400">Gunakan terus myIM3 pasti #LebihUntung</p>
+          <ul class="mt-2 flex flex-wrap items-center gap-1.5">
+            <li><a href="index.html#myim3" class="block focus-visible:ring-2 focus-visible:ring-white"><img src="images/badge-appstore.svg" alt="Download di App Store" class="h-6 w-auto"></a></li>
+            <li><a href="index.html#myim3" class="block focus-visible:ring-2 focus-visible:ring-white"><img src="images/badge-googleplay.svg" alt="Dapatkan di Google Play" class="h-6 w-auto"></a></li>
+            <li><a href="index.html#myim3" class="block focus-visible:ring-2 focus-visible:ring-white"><img src="images/badge-appgallery.svg" alt="Jelajahi di AppGallery" class="h-6 w-auto"></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="grid gap-0 md:grid-cols-4 md:gap-6">
+      <details class="group border-b border-neutral-700 py-4 md:border-0 md:py-0">
+        <summary class="flex cursor-pointer list-none items-center justify-between font-['Fredoka'] text-base font-semibold text-white focus-visible:ring-2 focus-visible:ring-white md:pointer-events-none [&::-webkit-details-marker]:hidden">Personal <span class="md:hidden" aria-hidden="true">&rsaquo;</span></summary>
+        <ul class="mt-4 space-y-3 text-sm"><li><a href="index.html#paket" class="transition-colors duration-200 hover:text-white focus-visible:ring-2 focus-visible:ring-white">Prabayar</a></li><li><a href="index.html#paket" class="transition-colors duration-200 hover:text-white focus-visible:ring-2 focus-visible:ring-white">Pascabayar</a></li><li><a href="index.html#layanan" class="transition-colors duration-200 hover:text-white focus-visible:ring-2 focus-visible:ring-white">Layanan Digital</a></li><li><a href="index.html#paket" class="transition-colors duration-200 hover:text-white focus-visible:ring-2 focus-visible:ring-white">Promo</a></li></ul>
+      </details>
+      <details class="group border-b border-neutral-700 py-4 md:border-0 md:py-0">
+        <summary class="flex cursor-pointer list-none items-center justify-between font-['Fredoka'] text-base font-semibold text-white focus-visible:ring-2 focus-visible:ring-white md:pointer-events-none [&::-webkit-details-marker]:hidden">Bisnis <span class="md:hidden" aria-hidden="true">&rsaquo;</span></summary>
+        <ul class="mt-4 space-y-3 text-sm"><li><a href="index.html#layanan" class="transition-colors duration-200 hover:text-white focus-visible:ring-2 focus-visible:ring-white">Mengapa Kami</a></li><li><a href="index.html#layanan" class="transition-colors duration-200 hover:text-white focus-visible:ring-2 focus-visible:ring-white">Produk</a></li><li><a href="index.html#layanan" class="transition-colors duration-200 hover:text-white focus-visible:ring-2 focus-visible:ring-white">Internet of Things</a></li><li><a href="index.html#bantuan" class="transition-colors duration-200 hover:text-white focus-visible:ring-2 focus-visible:ring-white">Dukungan</a></li><li><a href="index.html#layanan" class="transition-colors duration-200 hover:text-white focus-visible:ring-2 focus-visible:ring-white">Update</a></li><li><a href="index.html#layanan" class="transition-colors duration-200 hover:text-white focus-visible:ring-2 focus-visible:ring-white">Jadi Mitra</a></li></ul>
+      </details>
+      <details class="group border-b border-neutral-700 py-4 md:border-0 md:py-0">
+        <summary class="flex cursor-pointer list-none items-center justify-between font-['Fredoka'] text-base font-semibold text-white focus-visible:ring-2 focus-visible:ring-white md:pointer-events-none [&::-webkit-details-marker]:hidden">Perusahaan <span class="md:hidden" aria-hidden="true">&rsaquo;</span></summary>
+        <ul class="mt-4 space-y-3 text-sm"><li><a href="index.html#layanan" class="transition-colors duration-200 hover:text-white focus-visible:ring-2 focus-visible:ring-white">Perusahaan Kami</a></li><li><a href="index.html#layanan" class="transition-colors duration-200 hover:text-white focus-visible:ring-2 focus-visible:ring-white">Media</a></li><li><a href="index.html#layanan" class="transition-colors duration-200 hover:text-white focus-visible:ring-2 focus-visible:ring-white">Hubungan Investor</a></li><li><a href="index.html#layanan" class="transition-colors duration-200 hover:text-white focus-visible:ring-2 focus-visible:ring-white">CSR</a></li><li><a href="index.html#layanan" class="transition-colors duration-200 hover:text-white focus-visible:ring-2 focus-visible:ring-white">Karir</a></li></ul>
+      </details>
+      <details class="group border-b border-neutral-700 py-4 md:border-0 md:py-0">
+        <summary class="flex cursor-pointer list-none items-center justify-between font-['Fredoka'] text-base font-semibold text-white focus-visible:ring-2 focus-visible:ring-white md:pointer-events-none [&::-webkit-details-marker]:hidden">Care <span class="md:hidden" aria-hidden="true">&rsaquo;</span></summary>
+        <ul class="mt-4 space-y-3 text-sm"><li><a href="index.html#bantuan" class="transition-colors duration-200 hover:text-white focus-visible:ring-2 focus-visible:ring-white">Kebijakan Privasi</a></li><li><a href="index.html#bantuan" class="transition-colors duration-200 hover:text-white focus-visible:ring-2 focus-visible:ring-white">Syarat &amp; Ketentuan</a></li><li><a href="index.html#bantuan" class="transition-colors duration-200 hover:text-white focus-visible:ring-2 focus-visible:ring-white">Lokasi Gerai &amp; Layanan IM3</a></li><li><a href="index.html#layanan" class="transition-colors duration-200 hover:text-white focus-visible:ring-2 focus-visible:ring-white">Peta Cakupan Jaringan</a></li><li><a href="index.html#paket" class="transition-colors duration-200 hover:text-white focus-visible:ring-2 focus-visible:ring-white">Registrasi Prabayar</a></li></ul>
+      </details>
+    </div>
+  </div>
+
+  <div class="border-t border-neutral-800 bg-[#1a1a1a]">
+    <div class="mx-auto flex max-w-[1140px] flex-col gap-3 px-4 py-4 text-xs md:flex-row md:items-center md:justify-between">
+      <div class="flex flex-wrap items-center gap-x-4 gap-y-2">
+        <span class="font-['Fredoka'] font-semibold text-white">Pages:</span>
+        <a href="index.html" class="transition-colors duration-200 hover:text-white focus-visible:ring-2 focus-visible:ring-white">Home</a>
+        <a href="biodata.html" class="transition-colors duration-200 hover:text-white focus-visible:ring-2 focus-visible:ring-white">Biodata</a>
+        <a href="contact_us.html" class="font-semibold text-[#ffd600] focus-visible:ring-2 focus-visible:ring-white">Contact Us</a>
+        <a href="posts.html" class="transition-colors duration-200 hover:text-white focus-visible:ring-2 focus-visible:ring-white">Posts</a>
+        <a href="freepage.html" class="transition-colors duration-200 hover:text-white focus-visible:ring-2 focus-visible:ring-white">Free Page</a>
+      </div>
+      <div class="flex flex-wrap items-center gap-x-4 gap-y-2">
+        <span class="font-['Fredoka'] font-semibold text-white">Campus Links:</span>
+        <a href="https://fti.unai.edu/" target="_blank" rel="noopener noreferrer" class="transition-colors duration-200 hover:text-[#ffd600] focus-visible:ring-2 focus-visible:ring-white">FTI UNAI &#8599;</a>
+        <a href="https://unai.edu/" target="_blank" rel="noopener noreferrer" class="transition-colors duration-200 hover:text-[#ffd600] focus-visible:ring-2 focus-visible:ring-white">UNAI Website &#8599;</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="bg-[#222]">
+    <div class="mx-auto flex max-w-[1140px] flex-col items-center gap-4 px-4 py-4 text-sm md:flex-row md:justify-between">
+      <p class="text-center">Indosat Ooredoo Hutchison &copy; 2026 All Right Reserved</p>
+      <div class="flex items-center gap-2">
+        <span>Follow us</span>
+        <a href="https://www.facebook.com/IndosatIM3" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="flex h-8 w-8 items-center justify-center rounded-full bg-neutral-700 text-white transition duration-200 hover:bg-[#ed1c24] focus-visible:ring-2 focus-visible:ring-white"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-9h3l.5-3.5h-3.5V7.3c0-1 .3-1.8 1.8-1.8H17V2.4c-.3 0-1.3-.1-2.4-.1-2.6 0-4.3 1.6-4.3 4.5v2.7H7.5V13h2.8v9h3.2z"/></svg></a>
+        <a href="https://instagram.com/indosatim3" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="flex h-8 w-8 items-center justify-center rounded-full bg-neutral-700 transition duration-200 hover:bg-[#ed1c24] focus-visible:ring-2 focus-visible:ring-white"><img src="images/instagram.svg" alt="" width="16" height="16" class="h-4 w-4 brightness-0 invert"></a>
+        <a href="https://x.com/indosatim3" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)" class="flex h-8 w-8 items-center justify-center rounded-full bg-neutral-700 transition duration-200 hover:bg-[#ed1c24] focus-visible:ring-2 focus-visible:ring-white"><img src="images/x.svg" alt="" width="16" height="16" class="h-4 w-4 brightness-0 invert"></a>
+        <a href="https://youtube.com/indosat" target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="flex h-8 w-8 items-center justify-center rounded-full bg-neutral-700 transition duration-200 hover:bg-[#ed1c24] focus-visible:ring-2 focus-visible:ring-white"><img src="images/youtube.svg" alt="" width="16" height="16" class="h-4 w-4 brightness-0 invert"></a>
+        <a href="https://www.tiktok.com/@indosatim3" target="_blank" rel="noopener noreferrer" aria-label="TikTok" class="flex h-8 w-8 items-center justify-center rounded-full bg-neutral-700 transition duration-200 hover:bg-[#ed1c24] focus-visible:ring-2 focus-visible:ring-white"><img src="images/tiktok.svg" alt="" width="16" height="16" class="h-4 w-4 brightness-0 invert"></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/app.js"></script>
+<script>
+(() => {
+  const form = document.querySelector('#registration-form');
+  const errorSummary = document.querySelector('#form-error-summary');
+  const errorList = document.querySelector('#error-list');
+  const successBox = document.querySelector('#form-success');
+  const resetBtn = document.querySelector('#reset-btn');
+
+  const fields = ['fullName', 'nim', 'emailAddress', 'faculty', 'dob', 'phone', 'address'];
+
+  const setFieldError = (id, message) => {
+    const input = document.querySelector('#' + id);
+    const errEl = document.querySelector('#err-' + id);
+    if (message) {
+      input.classList.add('border-[#ed1c24]', 'bg-red-50/40');
+      input.classList.remove('border-neutral-300');
+      input.setAttribute('aria-invalid', 'true');
+      errEl.textContent = message;
+      errEl.classList.remove('hidden');
+    } else {
+      input.classList.remove('border-[#ed1c24]', 'bg-red-50/40');
+      input.classList.add('border-neutral-300');
+      input.removeAttribute('aria-invalid');
+      errEl.textContent = '';
+      errEl.classList.add('hidden');
+    }
+  };
+
+  const setGenderError = (message) => {
+    const errEl = document.querySelector('#err-gender');
+    const labels = document.querySelectorAll('#gender-group label');
+    labels.forEach((lbl) => {
+      lbl.classList.toggle('border-[#ed1c24]', Boolean(message));
+      lbl.classList.toggle('border-neutral-300', !message);
+    });
+    if (message) {
+      errEl.textContent = message;
+      errEl.classList.remove('hidden');
+    } else {
+      errEl.textContent = '';
+      errEl.classList.add('hidden');
+    }
+  };
+
+  const clearAllErrors = () => {
+    fields.forEach((id) => setFieldError(id, ''));
+    setGenderError('');
+    errorSummary.classList.add('hidden');
+    errorList.innerHTML = '';
+  };
+
+  fields.forEach((id) => {
+    const el = document.querySelector('#' + id);
+    el.addEventListener('input', () => setFieldError(id, ''));
+    el.addEventListener('change', () => setFieldError(id, ''));
+  });
+
+  document.querySelectorAll('input[name="gender"]').forEach((radio) => {
+    radio.addEventListener('change', () => setGenderError(''));
+  });
+
+  resetBtn.addEventListener('click', () => {
+    clearAllErrors();
+    successBox.classList.add('hidden');
+  });
+
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    clearAllErrors();
+    successBox.classList.add('hidden');
+
+    const errors = [];
+    let firstInvalidEl = null;
+
+    const fullName = document.querySelector('#fullName').value.trim();
+    const nim = document.querySelector('#nim').value.trim();
+    const emailAddress = document.querySelector('#emailAddress').value.trim();
+    const faculty = document.querySelector('#faculty').value.trim();
+    const dob = document.querySelector('#dob').value.trim();
+    const genderChecked = document.querySelector('input[name="gender"]:checked');
+    const phone = document.querySelector('#phone').value.trim();
+    const address = document.querySelector('#address').value.trim();
+
+    const recordError = (id, msg, focusEl) => {
+      errors.push(msg);
+      if (id === 'gender') {
+        setGenderError(msg);
+      } else {
+        setFieldError(id, msg);
+      }
+      if (!firstInvalidEl && focusEl) firstInvalidEl = focusEl;
+    };
+
+    if (!fullName) recordError('fullName', 'Full Name is required.', document.querySelector('#fullName'));
+    if (!nim) recordError('nim', 'Student ID (NIM) is required.', document.querySelector('#nim'));
+
+    if (!emailAddress) {
+      recordError('emailAddress', 'Email Address is required.', document.querySelector('#emailAddress'));
+    } else if (!/^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/.test(emailAddress)) {
+      recordError('emailAddress', 'Please enter a valid email address (e.g., student@example.edu).', document.querySelector('#emailAddress'));
+    }
+
+    if (!faculty) recordError('faculty', 'Please select a Faculty / Major.', document.querySelector('#faculty'));
+    if (!dob) recordError('dob', 'Date of Birth is required.', document.querySelector('#dob'));
+    if (!genderChecked) recordError('gender', 'Please select a Gender (Male or Female).', document.querySelector('input[name="gender"]'));
+
+    if (!phone) {
+      recordError('phone', 'Phone Number is required.', document.querySelector('#phone'));
+    } else if (!/^\d+$/.test(phone)) {
+      recordError('phone', 'Phone Number must contain numeric digits only (0-9).', document.querySelector('#phone'));
+    } else if (phone.length < 10) {
+      recordError('phone', 'Phone Number must be at least 10 digits long.', document.querySelector('#phone'));
+    }
+
+    if (!address) recordError('address', 'Address is required.', document.querySelector('#address'));
+
+    if (errors.length > 0) {
+      errorList.innerHTML = errors.map((msg) => `<li>${msg}</li>`).join('');
+      errorSummary.classList.remove('hidden');
+      errorSummary.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      if (firstInvalidEl) firstInvalidEl.focus();
+      return;
+    }
+
+    successBox.classList.remove('hidden');
+    form.reset();
+    successBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  });
+})();
+</script>
+</body>
+</html>
